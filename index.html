@@ -2,7 +2,7 @@
 <html lang="fa" dir="rtl"><head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>سامانه آزمون آنلاین ریاضی هشتم (فصل ۱ تا ۴)</title>
+  <title>آزمون آنلاین ریاضی هشتم</title>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -48,7 +48,7 @@
       font-weight: 600;
       color: #0f172a;
       background: #f1f5f9;
-      padding: 0.1rem 0.45rem;
+      padding: 0.12rem 0.48rem;
       border-radius: 0.4rem;
       vertical-align: middle;
       white-space: nowrap;
@@ -95,22 +95,15 @@
       line-height: 1;
       margin-left: 1px;
     }
-    .mixed-num {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.08rem;
-    }
 
-    /* Smooth tab & modal transitions */
     .fade-in {
-      animation: fadeIn 0.25s ease-out;
+      animation: fadeIn 0.22s ease-out;
     }
     @keyframes fadeIn {
       from { opacity: 0; transform: translateY(6px); }
       to { opacity: 1; transform: translateY(0); }
     }
 
-    /* Print styling */
     @media print {
       body {
         background: #ffffff !important;
@@ -134,41 +127,31 @@
       }
     }
   </style>
-<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:Vazirmatn, Tahoma, Arial, sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.fixed{position:fixed}.sticky{position:sticky}.inset-0{inset:0px}.bottom-5{bottom:1.25rem}.left-5{left:1.25rem}.top-0{top:0px}.z-30{z-index:30}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.mb-1{margin-bottom:0.25rem}.mb-1\.5{margin-bottom:0.375rem}.mb-2{margin-bottom:0.5rem}.mb-3{margin-bottom:0.75rem}.mb-3\.5{margin-bottom:0.875rem}.mb-4{margin-bottom:1rem}.mt-0\.5{margin-top:0.125rem}.mt-1{margin-top:0.25rem}.mt-1\.5{margin-top:0.375rem}.mt-3{margin-top:0.75rem}.mt-4{margin-top:1rem}.mt-5{margin-top:1.25rem}.mt-8{margin-top:2rem}.block{display:block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-10{height:2.5rem}.h-11{height:2.75rem}.h-12{height:3rem}.h-16{height:4rem}.h-3\.5{height:0.875rem}.h-4{height:1rem}.h-5{height:1.25rem}.h-6{height:1.5rem}.h-7{height:1.75rem}.h-8{height:2rem}.h-9{height:2.25rem}.max-h-full{max-height:100%}.min-h-screen{min-height:100vh}.w-10{width:2.5rem}.w-11{width:2.75rem}.w-12{width:3rem}.w-16{width:4rem}.w-3\.5{width:0.875rem}.w-4{width:1rem}.w-5{width:1.25rem}.w-6{width:1.5rem}.w-7{width:1.75rem}.w-8{width:2rem}.w-9{width:2.25rem}.w-full{width:100%}.min-w-\[200px\]{min-width:200px}.max-w-5xl{max-width:64rem}.max-w-full{max-width:100%}.max-w-lg{max-width:32rem}.max-w-md{max-width:28rem}.max-w-sm{max-width:24rem}.max-w-xl{max-width:36rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.cursor-pointer{cursor:pointer}.list-inside{list-style-position:inside}.list-decimal{list-style-type:decimal}.list-disc{list-style-type:disc}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:0.25rem}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-2\.5{gap:0.625rem}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.space-y-1 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.25rem * var(--tw-space-y-reverse))}.space-y-1\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.375rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.375rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.25rem * var(--tw-space-y-reverse))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.overflow-auto{overflow:auto}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.rounded{border-radius:0.25rem}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-xl{border-radius:0.75rem}.rounded-b-xl{border-bottom-right-radius:0.75rem;border-bottom-left-radius:0.75rem}.rounded-t-xl{border-top-left-radius:0.75rem;border-top-right-radius:0.75rem}.border{border-width:1px}.border-2{border-width:2px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-dashed{border-style:dashed}.border-amber-200{--tw-border-opacity:1;border-color:rgb(253 230 138 / var(--tw-border-opacity, 1))}.border-blue-200{--tw-border-opacity:1;border-color:rgb(191 219 254 / var(--tw-border-opacity, 1))}.border-brand-200{--tw-border-opacity:1;border-color:rgb(188 219 255 / var(--tw-border-opacity, 1))}.border-emerald-200{--tw-border-opacity:1;border-color:rgb(167 243 208 / var(--tw-border-opacity, 1))}.border-red-200{--tw-border-opacity:1;border-color:rgb(254 202 202 / var(--tw-border-opacity, 1))}.border-slate-100{--tw-border-opacity:1;border-color:rgb(241 245 249 / var(--tw-border-opacity, 1))}.border-slate-200{--tw-border-opacity:1;border-color:rgb(226 232 240 / var(--tw-border-opacity, 1))}.border-slate-300{--tw-border-opacity:1;border-color:rgb(203 213 225 / var(--tw-border-opacity, 1))}.border-slate-800{--tw-border-opacity:1;border-color:rgb(30 41 59 / var(--tw-border-opacity, 1))}.bg-amber-50{--tw-bg-opacity:1;background-color:rgb(255 251 235 / var(--tw-bg-opacity, 1))}.bg-blue-50{--tw-bg-opacity:1;background-color:rgb(239 246 255 / var(--tw-bg-opacity, 1))}.bg-brand-100{--tw-bg-opacity:1;background-color:rgb(217 235 255 / var(--tw-bg-opacity, 1))}.bg-brand-50{--tw-bg-opacity:1;background-color:rgb(238 246 255 / var(--tw-bg-opacity, 1))}.bg-brand-600{--tw-bg-opacity:1;background-color:rgb(29 78 216 / var(--tw-bg-opacity, 1))}.bg-emerald-100{--tw-bg-opacity:1;background-color:rgb(209 250 229 / var(--tw-bg-opacity, 1))}.bg-emerald-600{--tw-bg-opacity:1;background-color:rgb(5 150 105 / var(--tw-bg-opacity, 1))}.bg-red-50{--tw-bg-opacity:1;background-color:rgb(254 242 242 / var(--tw-bg-opacity, 1))}.bg-red-600{--tw-bg-opacity:1;background-color:rgb(220 38 38 / var(--tw-bg-opacity, 1))}.bg-slate-100{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity, 1))}.bg-slate-50\/70{background-color:rgb(248 250 252 / 0.7)}.bg-slate-800{--tw-bg-opacity:1;background-color:rgb(30 41 59 / var(--tw-bg-opacity, 1))}.bg-slate-900{--tw-bg-opacity:1;background-color:rgb(15 23 42 / var(--tw-bg-opacity, 1))}.bg-slate-900\/90{background-color:rgb(15 23 42 / 0.9)}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-white\/15{background-color:rgb(255 255 255 / 0.15)}.bg-white\/25{background-color:rgb(255 255 255 / 0.25)}.bg-gradient-to-l{background-image:linear-gradient(to left, var(--tw-gradient-stops))}.from-brand-700{--tw-gradient-from:#1e40af var(--tw-gradient-from-position);--tw-gradient-to:rgb(30 64 175 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.to-brand-500{--tw-gradient-to:#2563eb var(--tw-gradient-to-position)}.p-1{padding:0.25rem}.p-3{padding:0.75rem}.p-3\.5{padding:0.875rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.p-10{padding:2.5rem}.px-1{padding-left:0.25rem;padding-right:0.25rem}.px-1\.5{padding-left:0.375rem;padding-right:0.375rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-5{padding-top:1.25rem;padding-bottom:1.25rem}.py-6{padding-top:1.5rem;padding-bottom:1.5rem}.pb-3\.5{padding-bottom:0.875rem}.pr-1{padding-right:0.25rem}.pt-2{padding-top:0.5rem}.pt-4{padding-top:1rem}.text-center{text-align:center}.font-mono{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace}.text-\[11px\]{font-size:11px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-medium{font-weight:500}.font-semibold{font-weight:600}.leading-relaxed{line-height:1.625}.leading-tight{line-height:1.25}.text-amber-800{--tw-text-opacity:1;color:rgb(146 64 14 / var(--tw-text-opacity, 1))}.text-blue-800{--tw-text-opacity:1;color:rgb(30 64 175 / var(--tw-text-opacity, 1))}.text-blue-900{--tw-text-opacity:1;color:rgb(30 58 138 / var(--tw-text-opacity, 1))}.text-brand-100{--tw-text-opacity:1;color:rgb(217 235 255 / var(--tw-text-opacity, 1))}.text-brand-600{--tw-text-opacity:1;color:rgb(29 78 216 / var(--tw-text-opacity, 1))}.text-brand-700{--tw-text-opacity:1;color:rgb(30 64 175 / var(--tw-text-opacity, 1))}.text-brand-800{--tw-text-opacity:1;color:rgb(30 58 138 / var(--tw-text-opacity, 1))}.text-emerald-300{--tw-text-opacity:1;color:rgb(110 231 183 / var(--tw-text-opacity, 1))}.text-emerald-600{--tw-text-opacity:1;color:rgb(5 150 105 / var(--tw-text-opacity, 1))}.text-emerald-700{--tw-text-opacity:1;color:rgb(4 120 87 / var(--tw-text-opacity, 1))}.text-red-600{--tw-text-opacity:1;color:rgb(220 38 38 / var(--tw-text-opacity, 1))}.text-red-700{--tw-text-opacity:1;color:rgb(185 28 28 / var(--tw-text-opacity, 1))}.text-slate-200{--tw-text-opacity:1;color:rgb(226 232 240 / var(--tw-text-opacity, 1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139 / var(--tw-text-opacity, 1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105 / var(--tw-text-opacity, 1))}.text-slate-700{--tw-text-opacity:1;color:rgb(51 65 85 / var(--tw-text-opacity, 1))}.text-slate-800{--tw-text-opacity:1;color:rgb(30 41 59 / var(--tw-text-opacity, 1))}.text-slate-900{--tw-text-opacity:1;color:rgb(15 23 42 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.outline-none{outline:2px solid transparent;outline-offset:2px}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-transform{transition-property:transform;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-200{transition-duration:200ms}.hover\:border-brand-500:hover{--tw-border-opacity:1;border-color:rgb(37 99 235 / var(--tw-border-opacity, 1))}.hover\:bg-brand-50\/40:hover{background-color:rgb(238 246 255 / 0.4)}.hover\:bg-brand-500:hover{--tw-bg-opacity:1;background-color:rgb(37 99 235 / var(--tw-bg-opacity, 1))}.hover\:bg-brand-700:hover{--tw-bg-opacity:1;background-color:rgb(30 64 175 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-700:hover{--tw-bg-opacity:1;background-color:rgb(4 120 87 / var(--tw-bg-opacity, 1))}.hover\:bg-red-100:hover{--tw-bg-opacity:1;background-color:rgb(254 226 226 / var(--tw-bg-opacity, 1))}.hover\:bg-red-50:hover{--tw-bg-opacity:1;background-color:rgb(254 242 242 / var(--tw-bg-opacity, 1))}.hover\:bg-red-500:hover{--tw-bg-opacity:1;background-color:rgb(239 68 68 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-200:hover{--tw-bg-opacity:1;background-color:rgb(226 232 240 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-50:hover{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-700:hover{--tw-bg-opacity:1;background-color:rgb(51 65 85 / var(--tw-bg-opacity, 1))}.hover\:text-slate-900:hover{--tw-text-opacity:1;color:rgb(15 23 42 / var(--tw-text-opacity, 1))}.focus\:border-brand-500:focus{--tw-border-opacity:1;border-color:rgb(37 99 235 / var(--tw-border-opacity, 1))}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.focus\:ring-brand-200:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(188 219 255 / var(--tw-ring-opacity, 1))}.disabled\:opacity-50:disabled{opacity:0.5}@media (min-width: 640px){.sm\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.sm\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.sm\:p-5{padding:1.25rem}.sm\:p-6{padding:1.5rem}.sm\:text-2xl{font-size:1.5rem;line-height:2rem}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}.sm\:text-sm{font-size:0.875rem;line-height:1.25rem}.sm\:text-xl{font-size:1.25rem;line-height:1.75rem}.sm\:text-xs{font-size:0.75rem;line-height:1rem}}</style></head>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:Vazirmatn, Tahoma, Arial, sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.fixed{position:fixed}.sticky{position:sticky}.inset-0{inset:0px}.bottom-5{bottom:1.25rem}.left-5{left:1.25rem}.top-0{top:0px}.z-30{z-index:30}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.mx-2{margin-left:0.5rem;margin-right:0.5rem}.my-4{margin-top:1rem;margin-bottom:1rem}.mb-1{margin-bottom:0.25rem}.mb-1\.5{margin-bottom:0.375rem}.mb-2{margin-bottom:0.5rem}.mb-3{margin-bottom:0.75rem}.mb-3\.5{margin-bottom:0.875rem}.mb-4{margin-bottom:1rem}.mt-0\.5{margin-top:0.125rem}.mt-1{margin-top:0.25rem}.mt-4{margin-top:1rem}.mt-8{margin-top:2rem}.mt-2{margin-top:0.5rem}.mt-2\.5{margin-top:0.625rem}.block{display:block}.inline-block{display:inline-block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-10{height:2.5rem}.h-12{height:3rem}.h-16{height:4rem}.h-3\.5{height:0.875rem}.h-4{height:1rem}.h-5{height:1.25rem}.h-6{height:1.5rem}.h-9{height:2.25rem}.h-2\.5{height:0.625rem}.h-7{height:1.75rem}.h-auto{height:auto}.max-h-60{max-height:15rem}.max-h-full{max-height:100%}.min-h-screen{min-height:100vh}.w-10{width:2.5rem}.w-12{width:3rem}.w-16{width:4rem}.w-3\.5{width:0.875rem}.w-4{width:1rem}.w-5{width:1.25rem}.w-6{width:1.5rem}.w-9{width:2.25rem}.w-full{width:100%}.w-2\.5{width:0.625rem}.w-7{width:1.75rem}.min-w-\[200px\]{min-width:200px}.max-w-4xl{max-width:56rem}.max-w-full{max-width:100%}.max-w-lg{max-width:32rem}.max-w-md{max-width:28rem}.max-w-sm{max-width:24rem}.max-w-xl{max-width:36rem}.max-w-\[320px\]{max-width:320px}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.cursor-default{cursor:default}.cursor-pointer{cursor:pointer}.select-none{-webkit-user-select:none;user-select:none}.list-inside{list-style-position:inside}.list-disc{list-style-type:disc}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:0.25rem}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-2\.5{gap:0.625rem}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.gap-6{gap:1.5rem}.space-y-1 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.25rem * var(--tw-space-y-reverse))}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.25rem * var(--tw-space-y-reverse))}.space-y-1\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.375rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.375rem * var(--tw-space-y-reverse))}.overflow-auto{overflow:auto}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.rounded{border-radius:0.25rem}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-xl{border-radius:0.75rem}.border{border-width:1px}.border-2{border-width:2px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-b-2{border-bottom-width:2px}.border-dashed{border-style:dashed}.border-amber-200{--tw-border-opacity:1;border-color:rgb(253 230 138 / var(--tw-border-opacity, 1))}.border-blue-200{--tw-border-opacity:1;border-color:rgb(191 219 254 / var(--tw-border-opacity, 1))}.border-brand-200{--tw-border-opacity:1;border-color:rgb(188 219 255 / var(--tw-border-opacity, 1))}.border-emerald-200{--tw-border-opacity:1;border-color:rgb(167 243 208 / var(--tw-border-opacity, 1))}.border-red-200{--tw-border-opacity:1;border-color:rgb(254 202 202 / var(--tw-border-opacity, 1))}.border-slate-100{--tw-border-opacity:1;border-color:rgb(241 245 249 / var(--tw-border-opacity, 1))}.border-slate-200{--tw-border-opacity:1;border-color:rgb(226 232 240 / var(--tw-border-opacity, 1))}.border-slate-300{--tw-border-opacity:1;border-color:rgb(203 213 225 / var(--tw-border-opacity, 1))}.border-slate-800{--tw-border-opacity:1;border-color:rgb(30 41 59 / var(--tw-border-opacity, 1))}.border-slate-500{--tw-border-opacity:1;border-color:rgb(100 116 139 / var(--tw-border-opacity, 1))}.border-amber-300{--tw-border-opacity:1;border-color:rgb(252 211 77 / var(--tw-border-opacity, 1))}.bg-amber-50{--tw-bg-opacity:1;background-color:rgb(255 251 235 / var(--tw-bg-opacity, 1))}.bg-blue-50{--tw-bg-opacity:1;background-color:rgb(239 246 255 / var(--tw-bg-opacity, 1))}.bg-brand-100{--tw-bg-opacity:1;background-color:rgb(217 235 255 / var(--tw-bg-opacity, 1))}.bg-brand-50{--tw-bg-opacity:1;background-color:rgb(238 246 255 / var(--tw-bg-opacity, 1))}.bg-brand-600{--tw-bg-opacity:1;background-color:rgb(29 78 216 / var(--tw-bg-opacity, 1))}.bg-emerald-100{--tw-bg-opacity:1;background-color:rgb(209 250 229 / var(--tw-bg-opacity, 1))}.bg-emerald-600{--tw-bg-opacity:1;background-color:rgb(5 150 105 / var(--tw-bg-opacity, 1))}.bg-red-50{--tw-bg-opacity:1;background-color:rgb(254 242 242 / var(--tw-bg-opacity, 1))}.bg-red-600{--tw-bg-opacity:1;background-color:rgb(220 38 38 / var(--tw-bg-opacity, 1))}.bg-slate-100{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity, 1))}.bg-slate-800{--tw-bg-opacity:1;background-color:rgb(30 41 59 / var(--tw-bg-opacity, 1))}.bg-slate-900{--tw-bg-opacity:1;background-color:rgb(15 23 42 / var(--tw-bg-opacity, 1))}.bg-slate-900\/90{background-color:rgb(15 23 42 / 0.9)}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-white\/15{background-color:rgb(255 255 255 / 0.15)}.bg-white\/25{background-color:rgb(255 255 255 / 0.25)}.bg-emerald-50{--tw-bg-opacity:1;background-color:rgb(236 253 245 / var(--tw-bg-opacity, 1))}.bg-gradient-to-l{background-image:linear-gradient(to left, var(--tw-gradient-stops))}.from-brand-700{--tw-gradient-from:#1e40af var(--tw-gradient-from-position);--tw-gradient-to:rgb(30 64 175 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.to-brand-500{--tw-gradient-to:#2563eb var(--tw-gradient-to-position)}.p-3{padding:0.75rem}.p-3\.5{padding:0.875rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.p-10{padding:2.5rem}.px-1{padding-left:0.25rem;padding-right:0.25rem}.px-1\.5{padding-left:0.375rem;padding-right:0.375rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-3\.5{padding-top:0.875rem;padding-bottom:0.875rem}.py-4{padding-top:1rem;padding-bottom:1rem}.py-6{padding-top:1.5rem;padding-bottom:1.5rem}.pb-3\.5{padding-bottom:0.875rem}.pr-1{padding-right:0.25rem}.pt-2{padding-top:0.5rem}.pt-4{padding-top:1rem}.pr-4{padding-right:1rem}.text-left{text-align:left}.text-center{text-align:center}.font-mono{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace}.text-\[11px\]{font-size:11px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-medium{font-weight:500}.font-semibold{font-weight:600}.leading-relaxed{line-height:1.625}.leading-tight{line-height:1.25}.text-amber-800{--tw-text-opacity:1;color:rgb(146 64 14 / var(--tw-text-opacity, 1))}.text-blue-800{--tw-text-opacity:1;color:rgb(30 64 175 / var(--tw-text-opacity, 1))}.text-blue-900{--tw-text-opacity:1;color:rgb(30 58 138 / var(--tw-text-opacity, 1))}.text-brand-100{--tw-text-opacity:1;color:rgb(217 235 255 / var(--tw-text-opacity, 1))}.text-brand-600{--tw-text-opacity:1;color:rgb(29 78 216 / var(--tw-text-opacity, 1))}.text-brand-700{--tw-text-opacity:1;color:rgb(30 64 175 / var(--tw-text-opacity, 1))}.text-brand-800{--tw-text-opacity:1;color:rgb(30 58 138 / var(--tw-text-opacity, 1))}.text-emerald-300{--tw-text-opacity:1;color:rgb(110 231 183 / var(--tw-text-opacity, 1))}.text-emerald-600{--tw-text-opacity:1;color:rgb(5 150 105 / var(--tw-text-opacity, 1))}.text-emerald-700{--tw-text-opacity:1;color:rgb(4 120 87 / var(--tw-text-opacity, 1))}.text-red-600{--tw-text-opacity:1;color:rgb(220 38 38 / var(--tw-text-opacity, 1))}.text-red-700{--tw-text-opacity:1;color:rgb(185 28 28 / var(--tw-text-opacity, 1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184 / var(--tw-text-opacity, 1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139 / var(--tw-text-opacity, 1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105 / var(--tw-text-opacity, 1))}.text-slate-700{--tw-text-opacity:1;color:rgb(51 65 85 / var(--tw-text-opacity, 1))}.text-slate-800{--tw-text-opacity:1;color:rgb(30 41 59 / var(--tw-text-opacity, 1))}.text-slate-900{--tw-text-opacity:1;color:rgb(15 23 42 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-emerald-800{--tw-text-opacity:1;color:rgb(6 95 70 / var(--tw-text-opacity, 1))}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.outline-none{outline:2px solid transparent;outline-offset:2px}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-transform{transition-property:transform;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-200{transition-duration:200ms}.hover\:border-brand-500:hover{--tw-border-opacity:1;border-color:rgb(37 99 235 / var(--tw-border-opacity, 1))}.hover\:bg-brand-500:hover{--tw-bg-opacity:1;background-color:rgb(37 99 235 / var(--tw-bg-opacity, 1))}.hover\:bg-brand-700:hover{--tw-bg-opacity:1;background-color:rgb(30 64 175 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-700:hover{--tw-bg-opacity:1;background-color:rgb(4 120 87 / var(--tw-bg-opacity, 1))}.hover\:bg-red-100:hover{--tw-bg-opacity:1;background-color:rgb(254 226 226 / var(--tw-bg-opacity, 1))}.hover\:bg-red-50:hover{--tw-bg-opacity:1;background-color:rgb(254 242 242 / var(--tw-bg-opacity, 1))}.hover\:bg-red-500:hover{--tw-bg-opacity:1;background-color:rgb(239 68 68 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-200:hover{--tw-bg-opacity:1;background-color:rgb(226 232 240 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-50:hover{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-700:hover{--tw-bg-opacity:1;background-color:rgb(51 65 85 / var(--tw-bg-opacity, 1))}.focus\:border-brand-500:focus{--tw-border-opacity:1;border-color:rgb(37 99 235 / var(--tw-border-opacity, 1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.focus\:ring-brand-200:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(188 219 255 / var(--tw-ring-opacity, 1))}.disabled\:opacity-50:disabled{opacity:0.5}@media (min-width: 640px){.sm\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.sm\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.sm\:flex-row{flex-direction:row}.sm\:p-5{padding:1.25rem}.sm\:p-6{padding:1.5rem}.sm\:text-2xl{font-size:1.5rem;line-height:2rem}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}.sm\:text-sm{font-size:0.875rem;line-height:1.25rem}.sm\:text-xl{font-size:1.25rem;line-height:1.75rem}.sm\:text-base{font-size:1rem;line-height:1.5rem}}@media print{.print\:block{display:block}}</style></head>
 <body class="min-h-screen flex flex-col">
 
-  <!-- Top Navigation Header -->
+  <!-- Clean Student-Facing Header (No visible teacher/guide tabs) -->
   <header class="bg-white border-b border-slate-200 sticky top-0 z-30 no-print">
-    <div class="max-w-5xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+    <div class="max-w-4xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
       <div class="flex items-center gap-3">
-        <div class="w-10 h-10 rounded-xl bg-brand-600 text-white flex items-center justify-center shadow-sm">
+        <button id="secretLogoTrigger" type="button" title="آزمون آنلاین" aria-label="آزمون آنلاین" class="w-10 h-10 rounded-xl bg-brand-600 text-white flex items-center justify-center shadow-sm select-none cursor-default focus:outline-none">
           <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="calculator" class="lucide lucide-calculator w-5 h-5"><rect width="16" height="20" x="4" y="2" rx="2"></rect><line x1="8" x2="16" y1="6" y2="6"></line><line x1="16" x2="16" y1="14" y2="18"></line><path d="M16 10h.01"></path><path d="M12 10h.01"></path><path d="M8 10h.01"></path><path d="M12 14h.01"></path><path d="M8 14h.01"></path><path d="M12 18h.01"></path><path d="M8 18h.01"></path></svg>
-        </div>
+        </button>
         <div>
-          <h1 id="headerTitle" class="text-base sm:text-lg font-bold text-slate-900 leading-tight">امتحان میان‌ترم ریاضی هشتم (فصل ۱ تا ۴)</h1>
-          <p id="headerSubtitle" class="text-xs text-slate-500">دبیرستان دوره اول متوسطه | فصل ۱ تا ۴</p>
+          <h1 id="headerTitle" class="text-base sm:text-lg font-bold text-slate-900 leading-tight">امتحان ریاضی هشتم (فصل ۱ تا ۴)</h1>
+          <p id="headerSubtitle" class="text-xs text-slate-500">شهید بهروزی / محمدزاده | فصل ۱ تا ۴</p>
         </div>
       </div>
 
-      <nav class="flex items-center gap-1 bg-slate-100 p-1 rounded-xl">
-        <button id="tabStudentBtn" data-tab="student" class="nav-tab px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition flex items-center gap-1.5 text-slate-600 hover:text-slate-900">
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="file-text" class="lucide lucide-file-text w-4 h-4"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path><path d="M10 9H8"></path><path d="M16 13H8"></path><path d="M16 17H8"></path></svg>
-          <span>ورود دانش‌آموز</span>
-        </button>
-        <button id="tabTeacherBtn" data-tab="teacher" class="nav-tab px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition flex items-center gap-1.5 bg-white text-brand-700 shadow-sm">
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="shield-check" class="lucide lucide-shield-check w-4 h-4"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path><path d="m9 12 2 2 4-4"></path></svg>
-          <span>پنل دبیر</span>
-        </button>
-        <button id="tabGuideBtn" data-tab="guide" class="nav-tab px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition flex items-center gap-1.5 text-slate-600 hover:text-slate-900">
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="rocket" class="lucide lucide-rocket w-4 h-4"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"></path><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"></path><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"></path></svg>
-          <span>راهنمای رایگان</span>
-        </button>
-      </nav>
+      <button id="headerBackToStudentBtn" type="button" class="px-3 py-1.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs sm:text-sm font-semibold transition flex items-center gap-1.5">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-right" class="lucide lucide-arrow-right w-4 h-4"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+        <span>بازگشت به صفحه آزمون</span>
+      </button>
     </div>
   </header>
 
   <!-- Main Content -->
-  <main class="flex-1 max-w-5xl w-full mx-auto px-4 py-6">
+  <main class="flex-1 max-w-4xl w-full mx-auto px-4 py-6">
 
     <!-- ======================= STUDENT VIEW ======================= -->
     <section id="viewStudent" class="fade-in hidden">
@@ -178,10 +161,10 @@
         <div class="bg-gradient-to-l from-brand-700 to-brand-500 text-white p-6">
           <div class="inline-flex items-center gap-1.5 bg-white/15 text-xs font-medium px-2.5 py-1 rounded-full mb-3">
             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="sparkles" class="lucide lucide-sparkles w-3.5 h-3.5"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path><path d="M20 3v4"></path><path d="M22 5h-4"></path><path d="M4 17v2"></path><path d="M5 18H3"></path></svg>
-            <span>نسخه اختصاصی برای هر دانش‌آموز</span>
+            <span>برگه اختصاصی برای هر دانش‌آموز</span>
           </div>
-          <h2 id="welcomeExamTitle" class="text-xl sm:text-2xl font-extrabold mb-1.5">امتحان میان‌ترم ریاضی هشتم (فصل ۱ تا ۴)</h2>
-          <p id="welcomeSchoolLine" class="text-sm text-brand-100">دبیرستان دوره اول متوسطه • فصل ۱ تا ۴ (سوالات استاندارد کتاب با اعداد اختصاصی)</p>
+          <h2 id="welcomeExamTitle" class="text-xl sm:text-2xl font-extrabold mb-1.5">امتحان ریاضی هشتم (فصل ۱ تا ۴)</h2>
+          <p id="welcomeSchoolLine" class="text-sm text-brand-100">شهید بهروزی / محمدزاده • فصل‌های ۱ تا ۴ ریاضی هشتم</p>
         </div>
 
         <form id="studentLoginForm" class="p-6 space-y-4">
@@ -192,8 +175,9 @@
 
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div>
-              <label for="stuId" class="block text-sm font-semibold text-slate-700 mb-1.5">کد دانش‌آموزی / کدملی</label>
-              <input id="stuId" type="text" required="" placeholder="مثال: 1403012" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:border-brand-500 focus:ring-2 focus:ring-brand-200 outline-none text-sm">
+              <label for="stuPhone" class="block text-sm font-semibold text-slate-700 mb-1.5">شماره تلفن همراه</label>
+              <input id="stuPhone" type="tel" inputmode="numeric" required="" placeholder="09123456789" dir="ltr" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:border-brand-500 focus:ring-2 focus:ring-brand-200 outline-none text-sm text-left font-mono">
+              <p class="text-[11px] text-slate-500 mt-1">۱۱ رقم و با 09 شروع شود (شماره واقعی خودتان)</p>
             </div>
             <div>
               <label for="stuClass" class="block text-sm font-semibold text-slate-700 mb-1.5">نام کلاس</label>
@@ -207,33 +191,37 @@
               نکات مهم پیش از شروع:
             </p>
             <ul class="list-disc list-inside space-y-1 pr-1 text-blue-800">
-              <li>اعداد داخل سوالات برای هر کد دانش‌آموزی <strong>منحصربه‌فرد</strong> است.</li>
-              <li>راه‌حل‌ها را به ترتیب و خوانا روی برگه کاغذ بنویسید.</li>
-              <li>در پایان آزمون، از برگه خود عکس واضح بگیرید و در پایین همین صفحه بارگذاری کنید.</li>
+              <li>اعداد داخل سوالات برای هر شماره تلفن <strong>منحصربه‌فرد</strong> است.</li>
+              <li>اطلاعات شما در صورت رفرش شدن صفحه حفظ می‌شود.</li>
+              <li>در پایان آزمون، با دوربین گوشی از برگه خود عکس واضح بگیرید و ارسال کنید.</li>
             </ul>
           </div>
 
           <button type="submit" class="w-full bg-brand-600 hover:bg-brand-700 text-white font-bold py-3 rounded-xl shadow-sm transition flex items-center justify-center gap-2 text-sm">
-            <span>دریافت برگه امتحانی اختصاصی و شروع آزمون</span>
+            <span>دریافت برگه اختصاصی و شروع آزمون</span>
             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-left" class="lucide lucide-arrow-left w-4 h-4"><path d="m12 19-7-7 7-7"></path><path d="M19 12H5"></path></svg>
           </button>
         </form>
       </div>
 
       <!-- Active Exam View -->
-      <div id="studentExamView" class="hidden space-y-5">
+      <div id="studentExamView" class="space-y-5 hidden">
 
         <!-- Exam Header Bar -->
         <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-4 sm:p-5 print-card">
           <div class="flex flex-wrap items-center justify-between gap-4 border-b border-slate-100 pb-3.5 mb-3.5">
             <div>
-              <h2 id="examPaperTitle" class="text-lg sm:text-xl font-extrabold text-slate-900">امتحان میان‌ترم ریاضی هشتم (فصل ۱ تا ۴)</h2>
-              <p id="examPaperSchool" class="text-xs text-slate-500 mt-0.5">دبیرستان دوره اول متوسطه | بارم کل: ۲۰ نمره | مدت آزمون: 60 دقیقه</p>
+              <h2 id="examPaperTitle" class="text-lg sm:text-xl font-extrabold text-slate-900">امتحان ریاضی هشتم (فصل ۱ تا ۴)</h2>
+              <p id="examPaperSchool" class="text-xs text-slate-500 mt-0.5">شهید بهروزی / محمدزاده | بارم کل: ۲۰ نمره | مدت آزمون: ۶۰ دقیقه</p>
             </div>
-            <div class="flex items-center gap-2 no-print">
+            <div class="flex flex-wrap items-center gap-2 no-print">
+              <div id="leaveBadge" class="bg-amber-50 border border-amber-300 text-amber-800 px-2.5 py-1.5 rounded-xl flex items-center gap-1 text-xs font-bold" title="تعداد دفعات خروج از صفحه آزمون">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="eye" class="lucide lucide-eye w-3.5 h-3.5"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"></path><circle cx="12" cy="12" r="3"></circle></svg>
+                <span id="leaveBadgeText">خروج: ۱ بار</span>
+              </div>
               <div id="timerBox" class="bg-amber-50 border border-amber-200 text-amber-800 px-3 py-1.5 rounded-xl flex items-center gap-1.5 text-sm font-bold">
                 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="clock" class="lucide lucide-clock w-4 h-4"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-                <span id="timerText" dir="ltr">60:00</span>
+                <span id="timerText" dir="ltr">49:45</span>
               </div>
               <button id="printExamBtn" type="button" class="px-3 py-1.5 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-slate-700 text-xs sm:text-sm font-semibold flex items-center gap-1.5 transition">
                 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="printer" class="lucide lucide-printer w-4 h-4"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"></path><rect x="6" y="14" width="12" height="8" rx="1"></rect></svg>
@@ -248,25 +236,273 @@
           <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs sm:text-sm">
             <div class="bg-slate-50 rounded-xl px-3 py-2">
               <span class="text-slate-500 block text-[11px]">نام دانش‌آموز</span>
-              <strong id="paperStuName" class="text-slate-900">-</strong>
+              <strong id="paperStuName" class="text-slate-900">رضا محمدزاده بسطام</strong>
             </div>
             <div class="bg-slate-50 rounded-xl px-3 py-2">
-              <span class="text-slate-500 block text-[11px]">کد دانش‌آموزی</span>
-              <strong id="paperStuId" class="text-slate-900" dir="ltr">-</strong>
+              <span class="text-slate-500 block text-[11px]">شماره همراه</span>
+              <strong id="paperStuPhone" class="text-slate-900 font-mono" dir="ltr">09143321869</strong>
             </div>
             <div class="bg-slate-50 rounded-xl px-3 py-2">
               <span class="text-slate-500 block text-[11px]">کلاس</span>
-              <strong id="paperStuClass" class="text-slate-900">-</strong>
+              <strong id="paperStuClass" class="text-slate-900">هشتم الف</strong>
             </div>
             <div class="bg-brand-50 border border-brand-200 rounded-xl px-3 py-2">
               <span class="text-brand-700 block text-[11px]">کد اختصاصی برگه</span>
-              <strong id="paperVersionCode" class="text-brand-800 font-mono" dir="ltr">-</strong>
+              <strong id="paperVersionCode" class="text-brand-800 font-mono" dir="ltr">D-7723</strong>
             </div>
           </div>
         </div>
 
         <!-- Questions Container -->
-        <div id="questionsContainer" class="space-y-4"></div>
+        <div id="questionsContainer" class="space-y-4">
+            <div class="flex items-center gap-2 pt-2">
+              <span class="h-2.5 w-2.5 rounded-full bg-brand-600"></span>
+              <h3 class="text-sm sm:text-base font-extrabold text-brand-800">فصل ۱: عددهای صحیح و گویا</h3>
+            </div>
+          
+          <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-4 sm:p-5 print-card">
+            <div class="flex items-start justify-between gap-3 mb-2">
+              <div class="flex items-center gap-2">
+                <span class="w-7 h-7 rounded-lg bg-slate-100 text-slate-800 font-extrabold text-xs flex items-center justify-center shrink-0">۱</span>
+                <span class="text-xs font-bold text-slate-600">سوال ۱</span>
+              </div>
+              <span class="text-xs font-bold bg-brand-50 text-brand-700 border border-brand-200 px-2.5 py-0.5 rounded-full shrink-0">۱.۵ نمره</span>
+            </div>
+            <div class="text-sm text-slate-800 leading-relaxed pr-1">حاصل عبارت زیر را با رعایت ترتیب عملیات به دست آورید:<div class="mt-2.5 text-center"><span class="math text-base px-3 py-1.5">−8 <span class="math-sign">−</span> 3 × (3 + (−3)) + (5)</span></div></div>
+            
+              <div class="hidden print:block mt-8 border-b border-dashed border-slate-300 h-10"></div>
+            
+          </div>
+        
+          <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-4 sm:p-5 print-card">
+            <div class="flex items-start justify-between gap-3 mb-2">
+              <div class="flex items-center gap-2">
+                <span class="w-7 h-7 rounded-lg bg-slate-100 text-slate-800 font-extrabold text-xs flex items-center justify-center shrink-0">۲</span>
+                <span class="text-xs font-bold text-slate-600">سوال ۲</span>
+              </div>
+              <span class="text-xs font-bold bg-brand-50 text-brand-700 border border-brand-200 px-2.5 py-0.5 rounded-full shrink-0">۱.۵ نمره</span>
+            </div>
+            <div class="text-sm text-slate-800 leading-relaxed pr-1">حاصل عبارت زیر را به ساده‌ترین صورت به دست آورید:<div class="mt-2.5 text-center"><span class="math text-base px-3 py-2"><span class="math-sign">−</span><span class="frac"><span class="num">5</span><span class="den">8</span></span> <span class="math-sign">+</span> <span class="frac"><span class="num">6</span><span class="den">12</span></span> <span class="math-sign">−</span> (<span class="math-sign">−</span><span class="frac"><span class="num">1</span><span class="den">4</span></span>)</span></div></div>
+            
+              <div class="hidden print:block mt-8 border-b border-dashed border-slate-300 h-10"></div>
+            
+          </div>
+        
+          <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-4 sm:p-5 print-card">
+            <div class="flex items-start justify-between gap-3 mb-2">
+              <div class="flex items-center gap-2">
+                <span class="w-7 h-7 rounded-lg bg-slate-100 text-slate-800 font-extrabold text-xs flex items-center justify-center shrink-0">۳</span>
+                <span class="text-xs font-bold text-slate-600">سوال ۳</span>
+              </div>
+              <span class="text-xs font-bold bg-brand-50 text-brand-700 border border-brand-200 px-2.5 py-0.5 rounded-full shrink-0">۱.۵ نمره</span>
+            </div>
+            <div class="text-sm text-slate-800 leading-relaxed pr-1">ابتدا علامت حاصل را تعیین کنید و سپس حاصل ضرب و تقسیم زیر را به ساده‌ترین صورت بنویسید:<div class="mt-2.5 text-center"><span class="math text-base px-3 py-2">(<span class="math-sign">−</span><span class="frac"><span class="num">5</span><span class="den">7</span></span>) <span class="math-sign">×</span> (<span class="math-sign">−</span><span class="frac"><span class="num">8</span><span class="den">7</span></span>) <span class="math-sign">÷</span> (<span class="math-sign">−</span><span class="frac"><span class="num">3</span><span class="den">4</span></span>)</span></div></div>
+            
+              <div class="hidden print:block mt-8 border-b border-dashed border-slate-300 h-10"></div>
+            
+          </div>
+        
+          <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-4 sm:p-5 print-card">
+            <div class="flex items-start justify-between gap-3 mb-2">
+              <div class="flex items-center gap-2">
+                <span class="w-7 h-7 rounded-lg bg-slate-100 text-slate-800 font-extrabold text-xs flex items-center justify-center shrink-0">۴</span>
+                <span class="text-xs font-bold text-slate-600">سوال ۴</span>
+              </div>
+              <span class="text-xs font-bold bg-brand-50 text-brand-700 border border-brand-200 px-2.5 py-0.5 rounded-full shrink-0">۰.۵ نمره</span>
+            </div>
+            <div class="text-sm text-slate-800 leading-relaxed pr-1">در جای خالی علامت مناسب (<span class="math-plain">&lt;</span> یا <span class="math-plain">&gt;</span> یا <span class="math-plain">=</span>) قرار دهید:<div class="mt-2.5 text-center"><span class="math text-base px-3 py-2"><span class="math-sign">−</span><span class="frac"><span class="num">4</span><span class="den">6</span></span> <span class="inline-block border-b-2 border-slate-500 w-7 mx-2"></span> <span class="math-sign">−</span><span class="frac"><span class="num">2</span><span class="den">5</span></span></span></div></div>
+            
+              <div class="hidden print:block mt-8 border-b border-dashed border-slate-300 h-10"></div>
+            
+          </div>
+        
+            <div class="flex items-center gap-2 pt-2">
+              <span class="h-2.5 w-2.5 rounded-full bg-brand-600"></span>
+              <h3 class="text-sm sm:text-base font-extrabold text-brand-800">فصل ۲: عددهای اول</h3>
+            </div>
+          
+          <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-4 sm:p-5 print-card">
+            <div class="flex items-start justify-between gap-3 mb-2">
+              <div class="flex items-center gap-2">
+                <span class="w-7 h-7 rounded-lg bg-slate-100 text-slate-800 font-extrabold text-xs flex items-center justify-center shrink-0">۵</span>
+                <span class="text-xs font-bold text-slate-600">سوال ۵</span>
+              </div>
+              <span class="text-xs font-bold bg-brand-50 text-brand-700 border border-brand-200 px-2.5 py-0.5 rounded-full shrink-0">۱.۵ نمره</span>
+            </div>
+            <div class="text-sm text-slate-800 leading-relaxed pr-1">می‌خواهیم عددهای اول از <strong>۱ تا ۶۰</strong> را با <strong>روش غربال</strong> پیدا کنیم:<div class="mt-2 pr-4 space-y-1.5 text-sm text-slate-700"><div>الف) خط زدن مضرب‌های مرکب را از کدام عدد شروع و با مضرب‌های کدام عدد اول پایان می‌دهیم؟ (چرا؟)</div><div>ب) در مرحله حذف مضرب‌های عدد <strong>۳</strong>، اولین عددی که برای نخستین بار خط می‌خورد کدام است؟</div><div>پ) عددهای اول بین <strong>۴۰</strong> و <strong>۶۰</strong> را بنویسید.</div></div></div>
+            
+              <div class="hidden print:block mt-8 border-b border-dashed border-slate-300 h-10"></div>
+            
+          </div>
+        
+          <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-4 sm:p-5 print-card">
+            <div class="flex items-start justify-between gap-3 mb-2">
+              <div class="flex items-center gap-2">
+                <span class="w-7 h-7 rounded-lg bg-slate-100 text-slate-800 font-extrabold text-xs flex items-center justify-center shrink-0">۶</span>
+                <span class="text-xs font-bold text-slate-600">سوال ۶</span>
+              </div>
+              <span class="text-xs font-bold bg-brand-50 text-brand-700 border border-brand-200 px-2.5 py-0.5 rounded-full shrink-0">۱.۵ نمره</span>
+            </div>
+            <div class="text-sm text-slate-800 leading-relaxed pr-1">با استفاده از <strong>روش تقسیم</strong> (یافتن جذر تقریبی و بررسی بخش‌پذیری بر عددهای اول کوچک‌تر یا مساوی آن) مشخص کنید هر یک از عددهای زیر <strong>اول</strong> هستند یا <strong>مرکب</strong> (نام عددهای اولی که امتحان می‌کنید را بنویسید):<div class="mt-2.5 flex justify-center gap-6"><span class="math text-base px-4 py-1.5">الف) 109</span><span class="math text-base px-4 py-1.5">ب) 95</span></div></div>
+            
+              <div class="hidden print:block mt-8 border-b border-dashed border-slate-300 h-10"></div>
+            
+          </div>
+        
+          <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-4 sm:p-5 print-card">
+            <div class="flex items-start justify-between gap-3 mb-2">
+              <div class="flex items-center gap-2">
+                <span class="w-7 h-7 rounded-lg bg-slate-100 text-slate-800 font-extrabold text-xs flex items-center justify-center shrink-0">۷</span>
+                <span class="text-xs font-bold text-slate-600">سوال ۷</span>
+              </div>
+              <span class="text-xs font-bold bg-brand-50 text-brand-700 border border-brand-200 px-2.5 py-0.5 rounded-full shrink-0">۱ نمره</span>
+            </div>
+            <div class="text-sm text-slate-800 leading-relaxed pr-1"><div class="space-y-1.5 text-sm text-slate-700"><div>الف) آیا دو عدد <span class="math">18</span> و <span class="math">25</span> نسبت به هم اول هستند؟ دلیل خود را بنویسید.</div><div>ب) برای تساوی <span class="math">(8 , □) = 1</span> دو پاسخ مختلف که عدد <strong>مرکب</strong> باشند بنویسید.</div></div></div>
+            
+              <div class="hidden print:block mt-8 border-b border-dashed border-slate-300 h-10"></div>
+            
+          </div>
+        
+            <div class="flex items-center gap-2 pt-2">
+              <span class="h-2.5 w-2.5 rounded-full bg-brand-600"></span>
+              <h3 class="text-sm sm:text-base font-extrabold text-brand-800">فصل ۳: چندضلعی‌ها</h3>
+            </div>
+          
+          <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-4 sm:p-5 print-card">
+            <div class="flex items-start justify-between gap-3 mb-2">
+              <div class="flex items-center gap-2">
+                <span class="w-7 h-7 rounded-lg bg-slate-100 text-slate-800 font-extrabold text-xs flex items-center justify-center shrink-0">۸</span>
+                <span class="text-xs font-bold text-slate-600">سوال ۸</span>
+              </div>
+              <span class="text-xs font-bold bg-brand-50 text-brand-700 border border-brand-200 px-2.5 py-0.5 rounded-full shrink-0">۲ نمره</span>
+            </div>
+            <div class="text-sm text-slate-800 leading-relaxed pr-1">در یک <strong>۹ضلعی منتظم</strong> موارد زیر را محاسبه کنید:<div class="mt-2 pr-4 space-y-1 text-sm text-slate-700"><div>الف) مجموع زاویه‌های داخلی آن چند درجه است؟</div><div>ب) اندازه هر زاویه داخلی آن را به دست آورید.</div><div>پ) اندازه هر زاویه خارجی آن چند درجه است؟</div></div></div>
+            
+              <div class="hidden print:block mt-8 border-b border-dashed border-slate-300 h-10"></div>
+            
+          </div>
+        
+          <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-4 sm:p-5 print-card">
+            <div class="flex items-start justify-between gap-3 mb-2">
+              <div class="flex items-center gap-2">
+                <span class="w-7 h-7 rounded-lg bg-slate-100 text-slate-800 font-extrabold text-xs flex items-center justify-center shrink-0">۹</span>
+                <span class="text-xs font-bold text-slate-600">سوال ۹</span>
+              </div>
+              <span class="text-xs font-bold bg-brand-50 text-brand-700 border border-brand-200 px-2.5 py-0.5 rounded-full shrink-0">۲ نمره</span>
+            </div>
+            <div class="text-sm text-slate-800 leading-relaxed pr-1">شکل روبه‌رو متوازی‌الاضلاع <span class="math-plain">ABCD</span> است که زاویه <span class="math">D = 72°</span> می‌باشد. با ذکر دلیل، اندازه زاویه‌های <span class="math">x</span> و <span class="math">y</span> را به دست آورید:
+        <div class="flex justify-center my-4">
+          <svg viewBox="0 0 340 175" width="320" height="165" class="w-full max-w-[320px] h-auto bg-slate-50 border border-slate-200 rounded-xl" dir="ltr" role="img" aria-label="متوازی‌الاضلاع ABCD">
+            <!-- Parallelogram body: D(45,135), C(245,135), B(295,40), A(95,40) -->
+            <polygon points="45,135 245,135 295,40 95,40" fill="#e0f2fe" stroke="#0369a1" stroke-width="2.5" stroke-linejoin="round"></polygon>
+
+            <!-- Red shaded wedge for angle D (exact vector geometry) -->
+            <path d="M 45,135 L 82,135 A 37,37 0 0,0 62.2,102.2 Z" fill="#fecaca" fill-opacity="0.85" stroke="#dc2626" stroke-width="2"></path>
+
+            <!-- Parallel arrow marks on AB and DC -->
+            <path d="M 190,34 L 198,40 L 190,46" fill="none" stroke="#0369a1" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M 140,129 L 148,135 L 140,141" fill="none" stroke="#0369a1" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
+
+            <!-- Angle D numeric pill badge (clearly visible) -->
+            <rect x="78" y="102" width="46" height="24" rx="7" fill="#ffffff" stroke="#dc2626" stroke-width="1.5"></rect>
+            <text x="101" y="119" text-anchor="middle" font-size="14" font-weight="800" fill="#b91c1c" font-family="Vazirmatn, Arial, sans-serif">72°</text>
+
+            <!-- Angle A (y) pill badge -->
+            <rect x="97" y="50" width="28" height="23" rx="6" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.5"></rect>
+            <text x="111" y="66" text-anchor="middle" font-size="14" font-weight="800" fill="#1e40af" font-family="Arial, sans-serif">y</text>
+
+            <!-- Angle B (x) pill badge -->
+            <rect x="242" y="50" width="28" height="23" rx="6" fill="#ffffff" stroke="#047857" stroke-width="1.5"></rect>
+            <text x="256" y="66" text-anchor="middle" font-size="14" font-weight="800" fill="#047857" font-family="Arial, sans-serif">x</text>
+
+            <!-- Vertex Labels -->
+            <text x="86" y="30" text-anchor="middle" font-size="16" font-weight="800" fill="#0f172a" font-family="Arial, sans-serif">A</text>
+            <text x="304" y="30" text-anchor="middle" font-size="16" font-weight="800" fill="#0f172a" font-family="Arial, sans-serif">B</text>
+            <text x="255" y="158" text-anchor="middle" font-size="16" font-weight="800" fill="#0f172a" font-family="Arial, sans-serif">C</text>
+            <text x="35" y="158" text-anchor="middle" font-size="16" font-weight="800" fill="#0f172a" font-family="Arial, sans-serif">D</text>
+          </svg>
+        </div>
+      </div>
+            
+              <div class="hidden print:block mt-8 border-b border-dashed border-slate-300 h-10"></div>
+            
+          </div>
+        
+          <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-4 sm:p-5 print-card">
+            <div class="flex items-start justify-between gap-3 mb-2">
+              <div class="flex items-center gap-2">
+                <span class="w-7 h-7 rounded-lg bg-slate-100 text-slate-800 font-extrabold text-xs flex items-center justify-center shrink-0">۱۰</span>
+                <span class="text-xs font-bold text-slate-600">سوال ۱۰</span>
+              </div>
+              <span class="text-xs font-bold bg-brand-50 text-brand-700 border border-brand-200 px-2.5 py-0.5 rounded-full shrink-0">۱.۵ نمره</span>
+            </div>
+            <div class="text-sm text-slate-800 leading-relaxed pr-1">برای هر یک از شکل‌های زیر، <strong>تعداد محورهای تقارن</strong> و <strong>داشتن یا نداشتن مرکز تقارن</strong> را بنویسید:<div class="mt-2 pr-4 space-y-1 text-sm text-slate-700"><div>الف) <strong>شش‌ضلعی منتظم</strong></div><div>ب) <strong>متوازی‌الاضلاع (معمولی)</strong></div></div></div>
+            
+              <div class="hidden print:block mt-8 border-b border-dashed border-slate-300 h-10"></div>
+            
+          </div>
+        
+            <div class="flex items-center gap-2 pt-2">
+              <span class="h-2.5 w-2.5 rounded-full bg-brand-600"></span>
+              <h3 class="text-sm sm:text-base font-extrabold text-brand-800">فصل ۴: جبر و معادله</h3>
+            </div>
+          
+          <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-4 sm:p-5 print-card">
+            <div class="flex items-start justify-between gap-3 mb-2">
+              <div class="flex items-center gap-2">
+                <span class="w-7 h-7 rounded-lg bg-slate-100 text-slate-800 font-extrabold text-xs flex items-center justify-center shrink-0">۱۱</span>
+                <span class="text-xs font-bold text-slate-600">سوال ۱۱</span>
+              </div>
+              <span class="text-xs font-bold bg-brand-50 text-brand-700 border border-brand-200 px-2.5 py-0.5 rounded-full shrink-0">۱.۵ نمره</span>
+            </div>
+            <div class="text-sm text-slate-800 leading-relaxed pr-1">عبارت جبری زیر را ساده کنید:<div class="mt-2.5 text-center"><span class="math text-base px-3 py-1.5">5(2x − 2y) <span class="math-sign">−</span> 6(x − 4y) <span class="math-sign">−</span> 1y</span></div></div>
+            
+              <div class="hidden print:block mt-8 border-b border-dashed border-slate-300 h-10"></div>
+            
+          </div>
+        
+          <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-4 sm:p-5 print-card">
+            <div class="flex items-start justify-between gap-3 mb-2">
+              <div class="flex items-center gap-2">
+                <span class="w-7 h-7 rounded-lg bg-slate-100 text-slate-800 font-extrabold text-xs flex items-center justify-center shrink-0">۱۲</span>
+                <span class="text-xs font-bold text-slate-600">سوال ۱۲</span>
+              </div>
+              <span class="text-xs font-bold bg-brand-50 text-brand-700 border border-brand-200 px-2.5 py-0.5 rounded-full shrink-0">۱ نمره</span>
+            </div>
+            <div class="text-sm text-slate-800 leading-relaxed pr-1">مقدار عددی عبارت <span class="math">3x − 2y + 3</span> را به ازای <span class="math">x = −2</span> و <span class="math">y = 3</span> به دست آورید.</div>
+            
+              <div class="hidden print:block mt-8 border-b border-dashed border-slate-300 h-10"></div>
+            
+          </div>
+        
+          <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-4 sm:p-5 print-card">
+            <div class="flex items-start justify-between gap-3 mb-2">
+              <div class="flex items-center gap-2">
+                <span class="w-7 h-7 rounded-lg bg-slate-100 text-slate-800 font-extrabold text-xs flex items-center justify-center shrink-0">۱۳</span>
+                <span class="text-xs font-bold text-slate-600">سوال ۱۳</span>
+              </div>
+              <span class="text-xs font-bold bg-brand-50 text-brand-700 border border-brand-200 px-2.5 py-0.5 rounded-full shrink-0">۱ نمره</span>
+            </div>
+            <div class="text-sm text-slate-800 leading-relaxed pr-1">عبارت جبری زیر را با روش فاکتورگیری تجزیه کنید:<div class="mt-2.5 text-center"><span class="math text-base px-3 py-1.5">6x<span class="math-pow">2</span>y <span class="math-sign">−</span> 8xy<span class="math-pow">2</span></span></div></div>
+            
+              <div class="hidden print:block mt-8 border-b border-dashed border-slate-300 h-10"></div>
+            
+          </div>
+        
+          <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-4 sm:p-5 print-card">
+            <div class="flex items-start justify-between gap-3 mb-2">
+              <div class="flex items-center gap-2">
+                <span class="w-7 h-7 rounded-lg bg-slate-100 text-slate-800 font-extrabold text-xs flex items-center justify-center shrink-0">۱۴</span>
+                <span class="text-xs font-bold text-slate-600">سوال ۱۴</span>
+              </div>
+              <span class="text-xs font-bold bg-brand-50 text-brand-700 border border-brand-200 px-2.5 py-0.5 rounded-full shrink-0">۲ نمره</span>
+            </div>
+            <div class="text-sm text-slate-800 leading-relaxed pr-1">معادله زیر را حل کنید و سپس جواب به دست آمده را آزمایش (بررسی) نمایید:<div class="mt-2.5 text-center"><span class="math text-base px-3 py-1.5">5(x − 5) = 2x − 4</span></div></div>
+            
+              <div class="hidden print:block mt-8 border-b border-dashed border-slate-300 h-10"></div>
+            
+          </div>
+        </div>
 
         <!-- Photo Upload & Final Submission Section -->
         <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5 sm:p-6 no-print">
@@ -276,27 +512,35 @@
             </div>
             <div>
               <h3 class="text-base sm:text-lg font-bold text-slate-900">ارسال تصویر برگه پاسخنامه</h3>
-              <p class="text-xs sm:text-sm text-slate-500 mt-0.5">پس از نوشتن پاسخ‌ها روی برگه، از هر صفحه عکس واضح بگیرید و اینجا بارگذاری کنید (حداکثر ۴ تصویر). تصاویر به صورت خودکار فشرده می‌شوند تا سریع ارسال شوند.</p>
+              <p class="text-xs sm:text-sm text-slate-500 mt-0.5">از هر صفحه پاسخنامه خود عکس واضح بگیرید یا از گالری انتخاب کنید (حداکثر ۴ تصویر).</p>
             </div>
           </div>
 
-          <label for="photoInput" class="block border-2 border-dashed border-slate-300 hover:border-brand-500 hover:bg-brand-50/40 rounded-2xl p-6 text-center cursor-pointer transition">
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="upload-cloud" class="lucide lucide-upload-cloud w-8 h-8 text-brand-600 mx-auto mb-2"><path d="M12 13v8"></path><path d="M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242"></path><path d="m8 17 4-4 4 4"></path></svg>
-            <p class="text-sm font-bold text-slate-800">برای انتخاب یا گرفتن عکس با دوربین کلیک کنید</p>
-            <p class="text-xs text-slate-500 mt-1">فرمت‌های مجاز: JPG, PNG (حداکثر ۴ عکس)</p>
-            <input id="photoInput" type="file" accept="image/*" multiple="" class="hidden">
-          </label>
+          <!-- Separate Camera & Gallery Buttons -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <label for="cameraInput" class="flex items-center justify-center gap-2.5 bg-brand-600 hover:bg-brand-700 text-white font-bold py-3.5 px-4 rounded-2xl cursor-pointer transition shadow-sm text-sm">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="camera" class="lucide lucide-camera w-5 h-5"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"></path><circle cx="12" cy="13" r="3"></circle></svg>
+              <span>گرفتن عکس با دوربین</span>
+              <input id="cameraInput" type="file" accept="image/*" capture="environment" class="hidden">
+            </label>
+
+            <label for="photoInput" class="flex items-center justify-center gap-2.5 bg-white hover:bg-slate-50 text-slate-800 border-2 border-dashed border-slate-300 hover:border-brand-500 font-bold py-3.5 px-4 rounded-2xl cursor-pointer transition text-sm">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="image" class="lucide lucide-image w-5 h-5 text-brand-600"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"></rect><circle cx="9" cy="9" r="2"></circle><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"></path></svg>
+              <span>انتخاب عکس از گالری / فایل‌ها</span>
+              <input id="photoInput" type="file" accept="image/*" multiple="" class="hidden">
+            </label>
+          </div>
 
           <!-- Thumbnails -->
           <div id="uploadPreviewGrid" class="grid grid-cols-2 sm:grid-cols-4 gap-3 mt-4"></div>
 
           <div class="mt-4">
-            <label for="stuNote" class="block text-xs font-semibold text-slate-700 mb-1">توضیح اختیاری برای دبیر (اگر نکته‌ای دارید بنویسید):</label>
-            <textarea id="stuNote" rows="2" placeholder="مثال: سوال ۱۲ را در صفحه دوم حل کرده‌ام." class="w-full px-3.5 py-2 rounded-xl border border-slate-300 focus:border-brand-500 focus:ring-2 focus:ring-brand-200 outline-none text-sm"></textarea>
+            <label for="stuNote" class="block text-xs font-semibold text-slate-700 mb-1">توضیح اختیاری برای دبیر:</label>
+            <textarea id="stuNote" rows="2" placeholder="اگر نکته‌ای درباره برگه دارید اینجا بنویسید..." class="w-full px-3.5 py-2 rounded-xl border border-slate-300 focus:border-brand-500 focus:ring-2 focus:ring-brand-200 outline-none text-sm"></textarea>
           </div>
 
           <div class="mt-4 flex flex-wrap items-center justify-between gap-3">
-            <div id="connectionModeBadge" class="text-xs font-medium px-3 py-1.5 rounded-full bg-emerald-50 text-emerald-800 border border-emerald-200 flex items-center gap-1.5"><i data-lucide="cloud-check" class="w-3.5 h-3.5"></i><span>متصل به گوگل درایو دبیر</span></div>
+            <div id="connectionModeBadge" class="text-xs font-medium px-3 py-1.5 rounded-full bg-emerald-50 text-emerald-800 border border-emerald-200 flex items-center gap-1.5"><i data-lucide="cloud-check" class="w-3.5 h-3.5"></i><span>آماده ارسال آنلاین به دبیر</span></div>
             <button id="submitExamBtn" type="button" class="bg-emerald-600 hover:bg-emerald-700 disabled:opacity-50 text-white font-bold px-6 py-3 rounded-xl shadow-sm transition flex items-center gap-2 text-sm">
               <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="send" class="lucide lucide-send w-4 h-4"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"></path><path d="m21.854 2.147-10.94 10.939"></path></svg>
               <span>ثبت نهایی و ارسال برگه</span>
@@ -312,7 +556,7 @@
         </div>
         <h2 class="text-xl font-extrabold text-slate-900">برگه شما با موفقیت ثبت شد!</h2>
         <p id="successMsgText" class="text-sm text-slate-600 leading-relaxed">
-          پاسخنامه و تصویر برگه شما ذخیره شد و دبیر می‌تواند آن را همراه با کلید اختصاصی شما بررسی کند.
+          پاسخنامه و تصویر برگه شما ذخیره شد و دبیر می‌تواند آن را بررسی کند.
         </p>
         <div class="bg-slate-50 border border-slate-200 rounded-xl p-3 text-sm">
           کد رهگیری و نسخه برگه: <strong id="successVersionCode" class="font-mono text-brand-700" dir="ltr">-</strong>
@@ -323,7 +567,7 @@
       </div>
     </section>
 
-    <!-- ======================= TEACHER VIEW ======================= -->
+    <!-- ======================= HIDDEN TEACHER VIEW ======================= -->
     <section id="viewTeacher" class="fade-in">
 
       <!-- Teacher Login -->
@@ -332,7 +576,7 @@
           <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="lock" class="lucide lucide-lock w-6 h-6"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
         </div>
         <h2 class="text-lg font-extrabold text-slate-900 mb-1">ورود به پنل دبیر</h2>
-        <p class="text-xs text-slate-500 mb-4">برای مشاهده برگه‌های ارسالی، کلید تصحیح اختصاصی و تنظیمات آزمون رمز عبور را وارد کنید. (رمز پیش‌فرض: <strong dir="ltr" class="font-mono text-slate-800">1234</strong>)</p>
+        <p class="text-xs text-slate-500 mb-4">رمز عبور پنل دبیر را وارد کنید.</p>
         <form id="teacherLoginForm" class="space-y-3">
           <input id="teacherPassInput" type="password" required="" placeholder="رمز عبور دبیر" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:border-brand-500 focus:ring-2 focus:ring-brand-200 outline-none text-sm">
           <button type="submit" class="w-full bg-brand-600 hover:bg-brand-700 text-white font-bold py-2.5 rounded-xl text-sm transition">
@@ -349,7 +593,7 @@
             <button data-subtab="submissions" class="teacher-subtab px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition flex items-center gap-1.5">
               <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="inbox" class="lucide lucide-inbox w-4 h-4"><polyline points="22 12 16 12 14 15 10 15 8 12 2 12"></polyline><path d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"></path></svg>
               <span>برگه‌های ارسالی</span>
-              <span id="submissionCountBadge" class="bg-white/25 text-white text-[11px] px-1.5 py-0.5 rounded-full">0</span>
+              <span id="submissionCountBadge" class="bg-white/25 text-white text-[11px] px-1.5 py-0.5 rounded-full"></span>
             </button>
             <button data-subtab="answerkey" class="teacher-subtab px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition flex items-center gap-1.5">
               <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="key-round" class="lucide lucide-key-round w-4 h-4"><path d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z"></path><circle cx="16.5" cy="7.5" r=".5" fill="currentColor"></circle></svg>
@@ -357,7 +601,7 @@
             </button>
             <button data-subtab="settings" class="teacher-subtab px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-brand-600 text-white transition flex items-center gap-1.5">
               <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="settings" class="lucide lucide-settings w-4 h-4"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"></path><circle cx="12" cy="12" r="3"></circle></svg>
-              <span>تنظیمات و اتصال رایگان</span>
+              <span>تنظیمات و گوگل شیت</span>
             </button>
           </div>
           <button id="teacherLogoutBtn" type="button" class="text-xs font-semibold text-red-600 hover:bg-red-50 px-3 py-1.5 rounded-lg transition">
@@ -370,7 +614,7 @@
           <div class="flex flex-wrap items-center justify-between gap-3">
             <div>
               <h3 class="text-base font-extrabold text-slate-900">لیست برگه‌های ارسالی دانش‌آموزان</h3>
-              <p id="submissionsSourceText" class="text-xs text-slate-500 mt-0.5">حالت آزمایشی محلی: برای دریافت برگه‌های دانش‌آموزان از اینترنت، آدرس گوگل اسکریپت را در تنظیمات وارد کنید.</p>
+              <p id="submissionsSourceText" class="text-xs text-slate-500 mt-0.5">متصل به گوگل درایو ( برگه آنلاین +  برگه محلی)</p>
             </div>
             <div class="flex items-center gap-2">
               <button id="refreshSubmissionsBtn" type="button" class="px-3 py-1.5 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-xs font-semibold flex items-center gap-1.5 transition">
@@ -386,7 +630,7 @@
 
           <div id="submissionsListContainer" class="space-y-3">
           <div class="bg-white rounded-2xl border border-dashed border-slate-300 p-10 text-center text-slate-500 text-sm">
-            هنوز هیچ برگه‌ای ثبت نشده است. می‌توانید در تب «ورود دانش‌آموز» یک امتحان آزمایشی بدهید و عکس آپلود کنید تا اینجا نمایش داده شود.
+            هنوز هیچ برگه‌ای ثبت نشده است.
           </div>
         </div>
         </div>
@@ -395,9 +639,9 @@
         <div id="subtabAnswerkey" class="hidden space-y-4">
           <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5 no-print">
             <h3 class="text-base font-extrabold text-slate-900 mb-1">مشاهده سوالات و پاسخنامه دقیق هر دانش‌آموز</h3>
-            <p class="text-xs text-slate-500 mb-4">کد دانش‌آموزی را وارد کنید تا دقیقاً همان برگه‌ای که دانش‌آموز دیده به همراه جواب‌های نهایی محاسبه‌شده نمایش داده شود.</p>
+            <p class="text-xs text-slate-500 mb-4">شماره تلفن دانش‌آموز را وارد کنید تا دقیقاً همان سوالات همراه با منبع کتاب و پاسخ کلیدی نمایش داده شود.</p>
             <form id="answerKeyForm" class="flex flex-wrap gap-3">
-              <input id="akStuIdInput" type="text" required="" placeholder="کد دانش‌آموزی (مثال: 1403012)" class="flex-1 min-w-[200px] px-3.5 py-2.5 rounded-xl border border-slate-300 focus:border-brand-500 focus:ring-2 focus:ring-brand-200 outline-none text-sm">
+              <input id="akPhoneInput" type="tel" required="" placeholder="09123456789" dir="ltr" class="flex-1 min-w-[200px] px-3.5 py-2.5 rounded-xl border border-slate-300 focus:border-brand-500 focus:ring-2 focus:ring-brand-200 outline-none text-sm font-mono text-left">
               <button type="submit" class="bg-brand-600 hover:bg-brand-700 text-white font-bold px-5 py-2.5 rounded-xl text-sm transition flex items-center gap-1.5">
                 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="search" class="lucide lucide-search w-4 h-4"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path></svg>
                 <span>تولید کلید تصحیح</span>
@@ -412,8 +656,8 @@
         </div>
 
         <!-- Subtab: Settings -->
-        <div id="subtabSettings" class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5 sm:p-6">
-          <h3 class="text-base font-extrabold text-slate-900 mb-4">تنظیمات آزمون و اتصال به گوگل درایو / شیت (رایگان)</h3>
+        <div id="subtabSettings" class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5 sm:p-6 space-y-5">
+          <h3 class="text-base font-extrabold text-slate-900">تنظیمات آزمون و اتصال به گوگل اپ اسکریپت (گوگل شیت / درایو)</h3>
           <form id="settingsForm" class="space-y-4">
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div>
@@ -438,14 +682,21 @@
               </div>
             </div>
 
-            <div class="border-t border-slate-200 pt-4">
-              <label class="block text-xs font-bold text-slate-800 mb-1">
-                آدرس Web App گوگل اپ اسکریپت (برای ذخیره دائمی عکس برگه‌ها در گوگل درایو شما):
+            <div class="border-t border-slate-200 pt-4 space-y-2">
+              <label class="block text-xs font-bold text-slate-800">
+                آدرس Web App گوگل اپ اسکریپت (نه لینک خود گوگل شیت!):
               </label>
-              <input id="cfgScriptUrl" type="url" placeholder="https://script.google.com/macros/s/....../exec" dir="ltr" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-xs font-mono focus:border-brand-500 outline-none">
-              <p class="text-[11px] text-slate-500 mt-1.5 leading-relaxed">
-                اگر این کادر خالی باشد، سایت در حالت آزمایشی محلی کار می‌کند. برای دریافت این لینک به صورت کاملاً رایگان، تب <strong>«راهنمای رایگان»</strong> را ببینید.
-                وقتی فایل HTML را برای دانش‌آموزان روی هاست رایگان می‌گذارید، همین آدرس را درون خط <code class="bg-slate-100 px-1 rounded">DEFAULT_CONFIG.scriptUrl</code> در فایل HTML قرار دهید تا برای همه دانش‌آموزان خودکار فعال باشد!
+              <div class="flex flex-col sm:flex-row gap-2">
+                <input id="cfgScriptUrl" type="url" placeholder="https://script.google.com/macros/s/....../exec" dir="ltr" class="flex-1 px-3.5 py-2.5 rounded-xl border border-slate-300 text-xs font-mono focus:border-brand-500 outline-none">
+                <button id="testScriptBtn" type="button" class="px-4 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-white text-xs font-bold transition shrink-0 flex items-center justify-center gap-1.5">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="wifi" class="lucide lucide-wifi w-3.5 h-3.5"><path d="M12 20h.01"></path><path d="M2 8.82a15 15 0 0 1 20 0"></path><path d="M5 12.859a10 10 0 0 1 14 0"></path><path d="M8.5 16.429a5 5 0 0 1 7 0"></path></svg>
+                  <span>تست اتصال</span>
+                </button>
+              </div>
+              <div id="scriptTestResult" class="text-xs rounded-xl px-3 py-2 border bg-emerald-50 border-emerald-200 text-emerald-800">✅ اتصال موفق بود! ( برگه در گوگل شیت پیدا شد). حالا روی «دانلود index.html آماده آپلود» بزنید.</div>
+              <p class="text-[11px] text-slate-500 leading-relaxed">
+                <strong>نکته خیلی مهم:</strong> لینک درست حتماً با <code dir="ltr" class="bg-slate-100 px-1 rounded">https://script.google.com/macros/s/</code> شروع و با <code dir="ltr" class="bg-slate-100 px-1 rounded">/exec</code> تمام می‌شود.
+                لینک مستقیم گوگل شیت (<code dir="ltr" class="bg-slate-100 px-1 rounded">docs.google.com/spreadsheets/...</code>) کار نمی‌کند.
               </p>
             </div>
 
@@ -456,53 +707,21 @@
               </button>
               <button id="downloadConfiguredHtmlBtn" type="button" class="bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-5 py-2.5 rounded-xl text-sm transition flex items-center gap-1.5">
                 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="download" class="lucide lucide-download w-4 h-4"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" x2="12" y1="15" y2="3"></line></svg>
-                <span>دانلود فایل نهایی سایت (آماده آپلود)</span>
+                <span>دانلود index.html آماده آپلود</span>
               </button>
             </div>
           </form>
-        </div>
-      </div>
-    </section>
 
-    <!-- ======================= FREE HOSTING GUIDE VIEW ======================= -->
-    <section id="viewGuide" class="fade-in space-y-5 hidden">
-      <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6">
-        <div class="flex items-start gap-3 mb-4">
-          <div class="w-11 h-11 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0">
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="rocket" class="lucide lucide-rocket w-6 h-6"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"></path><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"></path><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"></path></svg>
-          </div>
-          <div>
-            <h2 class="text-lg sm:text-xl font-extrabold text-slate-900">راهنمای راه‌اندازی کاملاً رایگان (بدون هاست و دامنه پولی)</h2>
-            <p class="text-xs sm:text-sm text-slate-500 mt-1">برای اینکه دانش‌آموزان شما در خانه بتوانند امتحان بدهند و عکس برگه‌هایشان مستقیم در <strong>گوگل درایو</strong> شما ذخیره شود، فقط به یک ایمیل جیمیل نیاز دارید. هزینه کل: <strong>صفر تومان</strong>.</p>
-          </div>
-        </div>
-
-        <div class="space-y-6 mt-5">
-          <!-- Step 1 -->
-          <div class="border border-slate-200 rounded-2xl p-4 sm:p-5 bg-slate-50/70">
-            <div class="flex items-center gap-2.5 mb-2">
-              <span class="w-7 h-7 rounded-full bg-brand-600 text-white font-bold text-sm flex items-center justify-center">۱</span>
-              <h3 class="font-bold text-slate-900 text-sm sm:text-base">ساخت گوگل شیت و گوگل درایو برای ذخیره عکس برگه‌ها</h3>
+          <!-- Apps Script Code inside Teacher Panel -->
+          <div class="border-t border-slate-200 pt-4">
+            <div class="flex items-center justify-between mb-2">
+              <h4 class="text-xs font-bold text-slate-700">کد آماده Google Apps Script (برای بخش Extensions → Apps Script در گوگل شیت)</h4>
+              <button id="copyScriptBtn" type="button" class="bg-brand-600 hover:bg-brand-500 text-white px-3 py-1 rounded-lg text-[11px] font-bold flex items-center gap-1 transition">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="copy" class="lucide lucide-copy w-3.5 h-3.5"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path></svg>
+                <span>کپی کد Code.gs</span>
+              </button>
             </div>
-            <ol class="list-decimal list-inside text-xs sm:text-sm text-slate-700 space-y-1.5 leading-relaxed pr-1">
-              <li>وارد سایت <span dir="ltr" class="font-mono bg-white px-1.5 py-0.5 rounded border">sheets.google.com</span> شوید و یک جدول (Spreadsheet) جدید بسازید.</li>
-              <li>از منوی بالای جدول، وارد <strong>Extensions (افزونه‌ها) ← Apps Script</strong> شوید.</li>
-              <li>کد قبلی داخل صفحه را پاک کنید و کد زیر را به جای آن کپی کنید (دکمه کپی پایین را بزنید).</li>
-              <li>روی دکمه <strong>Deploy ← New deployment</strong> کلیک کنید.</li>
-              <li>نوع را روی <strong>Web app</strong> بگذارید، گزینه <em>Execute as</em> را <strong>Me</strong> و گزینه <em>Who has access</em> را روی <strong>Anyone</strong> قرار دهید و روی <strong>Deploy</strong> بزنید.</li>
-              <li>اگر گوگل پیام تایید امنیتی داد، روی <em>Review Permissions → Advanced → Go to ... (unsafe) → Allow</em> کلیک کنید.</li>
-              <li>لینکی که آخرش به <span dir="ltr" class="font-mono bg-white px-1 rounded">/exec</span> ختم می‌شود را کپی کنید.</li>
-            </ol>
-
-            <div class="mt-4">
-              <div class="flex items-center justify-between bg-slate-800 text-slate-200 px-3 py-2 rounded-t-xl text-xs">
-                <span class="font-mono">Code.gs (Google Apps Script)</span>
-                <button id="copyScriptBtn" type="button" class="bg-brand-600 hover:bg-brand-500 text-white px-2.5 py-1 rounded-lg text-[11px] font-bold flex items-center gap-1 transition">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="copy" class="lucide lucide-copy w-3.5 h-3.5"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path></svg>
-                  <span>کپی کردن کد</span>
-                </button>
-              </div>
-              <pre id="appsScriptCodeBlock" dir="ltr" class="bg-slate-900 text-emerald-300 text-[11px] sm:text-xs p-3.5 rounded-b-xl overflow-x-auto leading-relaxed font-mono">const SHEET_NAME = 'Submissions';
+            <pre id="appsScriptCodeBlock" dir="ltr" class="bg-slate-900 text-emerald-300 text-[11px] p-3.5 rounded-xl overflow-x-auto leading-relaxed font-mono max-h-60">const SHEET_NAME = 'Submissions';
 const FOLDER_NAME = 'Riyazi8_Exam_Photos';
 
 function getOrCreateFolder() {
@@ -515,7 +734,7 @@ function getOrCreateSheet() {
   let sheet = ss.getSheetByName(SHEET_NAME);
   if (!sheet) {
     sheet = ss.insertSheet(SHEET_NAME);
-    sheet.appendRow(['Timestamp', 'Name', 'StudentID', 'Class', 'VersionCode', 'Salt', 'Note', 'PhotoURLs']);
+    sheet.appendRow(['Timestamp', 'Name', 'Phone', 'Class', 'VersionCode', 'Salt', 'Note', 'PhotoURLs', 'LeaveCount', 'LeaveLogs']);
   }
   return sheet;
 }
@@ -533,7 +752,7 @@ function doPost(e) {
         const mimeMatch = parts[0].match(/data:(.*?);base64/);
         const mime = mimeMatch ? mimeMatch[1] : 'image/jpeg';
         const decoded = Utilities.base64Decode(parts[1]);
-        const safeName = (data.studentId || 'stu') + '_' + (data.versionCode || 'v') + '_p' + (idx + 1) + '.jpg';
+        const safeName = (data.phone || 'stu') + '_' + (data.versionCode || 'v') + '_p' + (idx + 1) + '.jpg';
         const blob = Utilities.newBlob(decoded, mime, safeName);
         const file = folder.createFile(blob);
         file.setSharing(DriveApp.Access.ANYONE_WITH_LINK, DriveApp.Permission.VIEW);
@@ -544,12 +763,14 @@ function doPost(e) {
     sheet.appendRow([
       new Date().toISOString(),
       data.name || '',
-      data.studentId || '',
+      "'" + (data.phone || ''),
       data.studentClass || '',
       data.versionCode || '',
       data.salt || '',
       data.note || '',
-      JSON.stringify(photoUrls)
+      JSON.stringify(photoUrls),
+      Number(data.leaveCount || 0),
+      JSON.stringify(data.leaveLogs || [])
     ]);
 
     return ContentService.createTextOutput(JSON.stringify({ ok: true, count: photoUrls.length }))
@@ -571,12 +792,14 @@ function doGet() {
       list.push({
         timestamp: rows[i][0],
         name: rows[i][1],
-        studentId: String(rows[i][2]),
+        phone: String(rows[i][2]).replace(/^'/, ''),
         studentClass: rows[i][3],
         versionCode: rows[i][4],
         salt: rows[i][5],
         note: rows[i][6],
         photos: urls,
+        leaveCount: Number(rows[i][8] || 0),
+        leaveLogs: (function(){ try { return JSON.parse(rows[i][9] || '[]'); } catch(e){ return []; } })(),
         source: 'drive'
       });
     }
@@ -587,48 +810,6 @@ function doGet() {
       .setMimeType(ContentService.MimeType.JSON);
   }
 }</pre>
-            </div>
-          </div>
-
-          <!-- Step 2 -->
-          <div class="border border-slate-200 rounded-2xl p-4 sm:p-5 bg-slate-50/70">
-            <div class="flex items-center gap-2.5 mb-2">
-              <span class="w-7 h-7 rounded-full bg-brand-600 text-white font-bold text-sm flex items-center justify-center">۲</span>
-              <h3 class="font-bold text-slate-900 text-sm sm:text-base">ذخیره لینک اسکریپت درون سایت</h3>
-            </div>
-            <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
-              وارد تب <strong>پنل دبیر ← تنظیمات و اتصال رایگان</strong> شوید (رمز پیش‌فرض: <code class="font-mono bg-white px-1 rounded">1234</code>).
-              لینک گوگل اسکریپت خود را در کادر مربوطه قرار دهید، رمز دبیر را عوض کنید و روی دکمه سبز <strong>«دانلود فایل نهایی سایت (آماده آپلود)»</strong> بزنید.
-              فایل دانلودشده را با نام <code class="font-mono bg-white px-1 rounded">index.html</code> ذخیره کنید.
-            </p>
-          </div>
-
-          <!-- Step 3 -->
-          <div class="border border-slate-200 rounded-2xl p-4 sm:p-5 bg-slate-50/70">
-            <div class="flex items-center gap-2.5 mb-2">
-              <span class="w-7 h-7 rounded-full bg-brand-600 text-white font-bold text-sm flex items-center justify-center">۳</span>
-              <h3 class="font-bold text-slate-900 text-sm sm:text-base">آپلود رایگان سایت روی اینترنت (GitHub Pages یا Netlify)</h3>
-            </div>
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-3 text-xs sm:text-sm text-slate-700">
-              <div class="bg-white rounded-xl border border-slate-200 p-4">
-                <p class="font-bold text-slate-900 mb-1.5">روش الف (سریع‌ترین): Netlify Drop</p>
-                <ol class="list-decimal list-inside space-y-1 leading-relaxed">
-                  <li>یک پوشه خالی بسازید و فایل <code class="font-mono">index.html</code> را داخل آن بگذارید.</li>
-                  <li>وارد <span dir="ltr" class="font-mono">app.netlify.com/drop</span> شوید (ثبت‌نام رایگان).</li>
-                  <li>پوشه را با موس بکشید و روی صفحه رها کنید.</li>
-                  <li>همان لحظه یک لینک رایگان (مثلاً <span dir="ltr" class="font-mono">my-exam.netlify.app</span>) می‌گیرید که می‌توانید برای دانش‌آموزان بفرستید!</li>
-                </ol>
-              </div>
-              <div class="bg-white rounded-xl border border-slate-200 p-4">
-                <p class="font-bold text-slate-900 mb-1.5">روش ب (همیشگی و محبوب): GitHub Pages</p>
-                <ol class="list-decimal list-inside space-y-1 leading-relaxed">
-                  <li>در سایت <span dir="ltr" class="font-mono">github.com</span> حساب رایگان بسازید.</li>
-                  <li>یک Repository جدید بسازید و فایل <code class="font-mono">index.html</code> را در آن آپلود کنید.</li>
-                  <li>وارد بخش <strong>Settings ← Pages</strong> شوید و شاخه <code class="font-mono">main</code> را انتخاب و Save کنید.</li>
-                  <li>لینک دائمی رایگان شما آماده است و می‌توانید بدون محدودیت از آن استفاده کنید.</li>
-                </ol>
-              </div>
-            </div>
           </div>
         </div>
       </div>
@@ -657,38 +838,46 @@ function doGet() {
   </div>
 
   <!-- Toast Notification -->
-  <div id="toastBox" class="fixed bottom-5 left-5 z-50 px-4 py-3 rounded-xl shadow-lg text-xs sm:text-sm font-semibold max-w-sm fade-in bg-emerald-600 text-white hidden">با موفقیت وارد پنل دبیر شدید.</div>
+  <div id="toastBox" class="fixed bottom-5 left-5 z-50 px-4 py-3 rounded-xl shadow-lg text-xs sm:text-sm font-semibold max-w-sm fade-in bg-emerald-600 text-white">تنظیمات با موفقیت ذخیره شد.</div>
 
   <!-- Footer -->
-  <footer class="text-center text-xs text-slate-500 py-5 border-t border-slate-200 bg-white mt-8 no-print">
-    ساخته‌شده بر اساس سرفصل‌های کتاب ریاضی پایه هشتم (فصل ۱ تا ۴) | طراحی اختصاصی برای برگزاری آزمون‌های بدون هزینه
+  <footer class="text-center text-xs text-slate-400 py-4 border-t border-slate-200 bg-white mt-8 no-print">
+    سامانه آزمون آنلاین ریاضی پایه هشتم
   </footer>
 
   <script>
     // ================== DEFAULT EMBEDDED CONFIG ==================
-    // When teacher uses "Download Configured HTML", this block gets updated automatically!
+    // When using "Download index.html", this block is updated automatically!
     const DEFAULT_CONFIG = {
-      "title": "امتحان میان‌ترم ریاضی هشتم (فصل ۱ تا ۴)",
-      "school": "دبیرستان دوره اول متوسطه",
+      "title": "امتحان ریاضی هشتم (فصل ۱ تا ۴)",
+      "school": "شهید بهروزی / محمدزاده",
       "durationMinutes": 60,
       "salt": "TERM1-1405",
       "teacherPass": "1363623052",
-      "scriptUrl": "https://script.google.com/macros/s/AKfycbzCd_7tYAyqzo4u5NiFr5Pmfjqxle_DnTix4-iDZyLJCyXrxX9N1q1yFbnF7jQPr3jezw/exec"
+      "scriptUrl": "https://script.google.com/macros/s/AKfycbzZVri0kDQx0e_jvqpyYiPpEEHB_UmsoTb0cGDO4CIwOOmZP7a_uXzLtcLPhr2UTv5nJw/exec"
 };
 
-    const STORAGE_KEY_CFG = "riyazi8_exam_cfg_v1";
-    const STORAGE_KEY_SUBS = "riyazi8_exam_subs_v1";
+    const STORAGE_KEY_CFG = "riyazi8_exam_cfg_v2";
+    const STORAGE_KEY_SUBS = "riyazi8_exam_subs_v2";
+    const STORAGE_KEY_SESSION = "riyazi8_active_session_v2";
 
     // ================== SAFE STORAGE ==================
     function loadConfig() {
+      let merged = { ...DEFAULT_CONFIG };
       try {
         const raw = localStorage.getItem(STORAGE_KEY_CFG);
         if (raw) {
           const parsed = JSON.parse(raw);
-          return { ...DEFAULT_CONFIG, ...parsed };
+          merged = { ...DEFAULT_CONFIG, ...parsed };
+          // BUG FIX: Never let an old empty localStorage scriptUrl wipe out a newly embedded DEFAULT_CONFIG.scriptUrl
+          if (DEFAULT_CONFIG.scriptUrl && DEFAULT_CONFIG.scriptUrl.startsWith("https://script.google.com/")) {
+            if (!parsed.scriptUrl || !parsed.scriptUrl.startsWith("https://script.google.com/")) {
+              merged.scriptUrl = DEFAULT_CONFIG.scriptUrl;
+            }
+          }
         }
       } catch (e) {}
-      return { ...DEFAULT_CONFIG };
+      return merged;
     }
 
     function saveConfig(cfg) {
@@ -711,24 +900,80 @@ function doGet() {
       } catch (e) {}
     }
 
+    function saveActiveSession() {
+      if (!activeStudent) return;
+      const payload = {
+        student: activeStudent,
+        note: document.getElementById("stuNote").value || "",
+        photos: uploadedPhotos
+      };
+      try {
+        localStorage.setItem(STORAGE_KEY_SESSION, JSON.stringify(payload));
+      } catch (e) {
+        // If localStorage quota is full due to large photos, at least keep student info & note
+        try {
+          localStorage.setItem(STORAGE_KEY_SESSION, JSON.stringify({
+            student: activeStudent,
+            note: document.getElementById("stuNote").value || "",
+            photos: []
+          }));
+        } catch (err) {}
+      }
+    }
+
+    function loadActiveSession() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY_SESSION);
+        if (raw) return JSON.parse(raw);
+      } catch (e) {}
+      return null;
+    }
+
+    function clearActiveSession() {
+      try {
+        localStorage.removeItem(STORAGE_KEY_SESSION);
+      } catch (e) {}
+    }
+
     // ================== APP STATE ==================
     let config = loadConfig();
     let activeStudent = null;
-    let uploadedPhotos = []; // Array of compressed base64 JPEG strings
+    let uploadedPhotos = [];
     let timerInterval = null;
-    let remainingSeconds = 0;
     let teacherLoggedIn = false;
     let remoteSubmissions = [];
     let lbState = { rotate: 0, zoom: 1 };
+    let logoClickCount = 0;
+    let logoClickTimer = null;
+    let isPickingFile = false;
+    let lastLeaveTs = 0;
 
     // ================== UTILITIES ==================
+    function toEnDigits(str) {
+      return String(str || "")
+        .replace(/[۰-۹]/g, d => "۰۱۲۳۴۵۶۷۸۹".indexOf(d))
+        .replace(/[٠-٩]/g, d => "٠١٢٣٤٥٦٧٨٩".indexOf(d));
+    }
+
+    function toFaDigits(str) {
+      return String(str || "").replace(/\d/g, d => "۰۱۲۳۴۵۶۷۸۹"[d]);
+    }
+
+    function normalizePhone(raw) {
+      return toEnDigits(raw).replace(/\D/g, "");
+    }
+
+    function isValidIranMobile(phone) {
+      return /^09\d{9}$/.test(phone);
+    }
+
     function showToast(msg, type = "info") {
       const box = document.getElementById("toastBox");
       box.textContent = msg;
       box.className = "fixed bottom-5 left-5 z-50 px-4 py-3 rounded-xl shadow-lg text-xs sm:text-sm font-semibold max-w-sm fade-in " +
         (type === "error" ? "bg-red-600 text-white" : type === "success" ? "bg-emerald-600 text-white" : "bg-slate-900 text-white");
       clearTimeout(box._t);
-      box._t = setTimeout(() => { box.classList.add("hidden"); }, 3500);
+      box._t = setTimeout(() => { box.classList.add("hidden"); }, 4000);
     }
 
     function hashString(str) {
@@ -826,32 +1071,34 @@ function doGet() {
         .join(` <span class="math-sign">×</span> `);
     }
 
-    function getVersionCode(studentId, salt) {
-      const h = hashString(`${salt}::${String(studentId).trim()}`);
+    function getVersionCode(phoneKey, salt) {
+      const h = hashString(`${salt}::${normalizePhone(phoneKey)}`);
       const letters = "ABCDEFGHJKLMNPQRSTUVWXYZ";
       const ch = letters[h % letters.length];
       const num = String((h % 9000) + 1000);
       return `${ch}-${num}`;
     }
 
+    function isValidScriptUrl(url) {
+      return /^https:\/\/script\.google\.com\/macros\/s\/[^/]+\/exec(\?.*)?$/.test((url || "").trim());
+    }
+
     // ================== QUESTION GENERATOR (CHAPTERS 1 TO 4) ==================
-    // Based on standard exercises from Iranian 8th-grade Mathematics textbook
-    function generateExam(studentId, salt) {
-      const normalizedId = String(studentId || "").trim();
-      const seed = hashString(`${salt}::${normalizedId}`);
+    function generateExam(phoneKey, salt) {
+      const normalized = normalizePhone(phoneKey) || String(phoneKey || "").trim();
+      const seed = hashString(`${salt}::${normalized}`);
       const rng = mulberry32(seed);
-      const versionCode = getVersionCode(normalizedId, salt);
+      const versionCode = getVersionCode(normalized, salt);
 
       const questions = [];
 
       // -------- CHAPTER 1: عددهای صحیح و گویا (۵ نمره) --------
-      // Q1: Integer order of operations (تمرین صفحه ۵)
       const q1a = -randInt(rng, 4, 12);
       const q1b = randInt(rng, 3, 7);
       const q1c = -randInt(rng, 2, 6);
       const q1d = randInt(rng, 2, 5);
       const q1e = randInt(rng, 4, 10) * (rng() > 0.5 ? 1 : -1);
-      const q1inner = q1b + q1c; // e.g., 5 + (-3)
+      const q1inner = q1b + q1c;
       const q1ans = q1a - q1d * q1inner + q1e;
       questions.push({
         id: 1,
@@ -862,12 +1109,11 @@ function doGet() {
         answerHTML: `<span class="math">(${fmtSigned(q1b)} + (${fmtSigned(q1c)})) = ${fmtSigned(q1inner)}</span> ← <span class="math">${fmtSigned(q1a)} − (${fmtSigned(q1d * q1inner)}) + (${fmtSigned(q1e)}) = ${fmtSigned(q1ans)}</span>`
       });
 
-      // Q2: Rational addition/subtraction with different denominators (تمرین صفحه ۱۳)
       const densPairs = [[3, 4], [4, 6], [5, 6], [6, 8], [6, 9], [4, 10], [8, 12]];
       const [d1, d2] = pick(rng, densPairs);
-      let n1 = -randInt(rng, 1, d1 - 1);
-      let n2 = randInt(rng, 1, d2 - 1);
-      let n3 = -randInt(rng, 1, 2);
+      const n1 = -randInt(rng, 1, d1 - 1);
+      const n2 = randInt(rng, 1, d2 - 1);
+      const n3 = -randInt(rng, 1, 2);
       const d3 = pick(rng, [2, 3, 4]);
       const commonD = lcm(lcm(d1, d2), d3);
       const resNum = n1 * (commonD / d1) + n2 * (commonD / d2) - n3 * (commonD / d3);
@@ -881,7 +1127,6 @@ function doGet() {
         answerHTML: `مخرج مشترک: <span class="math">${commonD}</span> | صورت: <span class="math">${n1*(commonD/d1)} + ${n2*(commonD/d2)} − (${n3*(commonD/d3)}) = ${resNum}</span> | جواب ساده: <span class="math">${fmtFracHTML(resF.num, resF.den)}</span>`
       });
 
-      // Q3: Rational multiplication & division (تمرین صفحه ۱۷)
       const m1n = -randInt(rng, 2, 7);
       const m1d = randInt(rng, 3, 9);
       const m2n = randInt(rng, 2, 8);
@@ -898,7 +1143,6 @@ function doGet() {
         answerHTML: `علامت: <span class="math">${q3Res.num >= 0 ? "مثبت (+)" : "منفی (−)"}</span> | پاسخ ساده: <span class="math">${fmtFracHTML(q3Res.num, q3Res.den)}</span>`
       });
 
-      // Q4: Comparing two negative rational numbers (کاردرکلاس صفحه ۷)
       const cd1 = pick(rng, [4, 5, 6, 8]);
       const cd2 = pick(rng, [3, 5, 7, 9]);
       const cn1 = -randInt(rng, 1, cd1 - 1);
@@ -915,60 +1159,91 @@ function doGet() {
         answerHTML: `<span class="math">${fmtRawFrac(cn1, cd1)} <span class="math-sign">${cmp}</span> ${fmtRawFrac(cn2, cd2)}</span>`
       });
 
-      // -------- CHAPTER 2: عددهای اول (۴ نمره) --------
-      // Q5: Prime check using sqrt rule (تمرین صفحه ۲۳)
-      const primePool = [83, 89, 97, 101, 103, 107, 109, 113, 127, 131, 137, 139];
+      // -------- CHAPTER 2: عددهای اول (۴ نمره) - مطابق دقیق چاپ ۱۴۰۴ --------
+      // Q5: Sieve of Eratosthenes (روش غربال - صفحات ۲۴، ۲۵ و تمرین‌های صفحه ۲۷ و ۲۸)
+      const sieveLimit = pick(rng, [50, 60, 70, 80, 100]);
+      const maxSievePrime = (() => {
+        const primes = [2, 3, 5, 7, 11];
+        let last = 2;
+        for (const p of primes) {
+          if (p * p <= sieveLimit) last = p;
+        }
+        return last;
+      })();
+      const sievePrimesList = [];
+      for (let x = 2; x <= sieveLimit; x++) {
+        let isP = true;
+        for (let d = 2; d * d <= x; d++) {
+          if (x % d === 0) { isP = false; break; }
+        }
+        if (isP) sievePrimesList.push(x);
+      }
+      const askPrime = pick(rng, [3, 5, 7]);
+      const firstCrossed = askPrime * askPrime;
+      const rangeStart = pick(rng, [20, 30, 40]);
+      const rangePrimes = sievePrimesList.filter(p => p > rangeStart && p <= rangeStart + 20);
+      questions.push({
+        id: 5,
+        chapter: "فصل ۲: عددهای اول",
+        source: "مطابق روش غربال (صفحه ۲۴، ۲۵، ۲۷ و مرور فصل صفحه ۲۸)",
+        points: 1.5,
+        promptHTML: `می‌خواهیم عددهای اول از <strong>۱ تا ${toFaDigits(sieveLimit)}</strong> را با <strong>روش غربال</strong> پیدا کنیم:<div class="mt-2 pr-4 space-y-1.5 text-sm text-slate-700"><div>الف) خط زدن مضرب‌های مرکب را از کدام عدد شروع و با مضرب‌های کدام عدد اول پایان می‌دهیم؟ (چرا؟)</div><div>ب) در مرحله حذف مضرب‌های عدد <strong>${toFaDigits(askPrime)}</strong>، اولین عددی که برای نخستین بار خط می‌خورد کدام است؟</div><div>پ) عددهای اول بین <strong>${toFaDigits(rangeStart)}</strong> و <strong>${toFaDigits(rangeStart + 20)}</strong> را بنویسید.</div></div>`,
+        answerHTML: `الف) شروع از <strong>2</strong> و پایان با مضرب‌های <strong>${maxSievePrime}</strong> (زیرا مربع عدد اول بعدی از ${sieveLimit} بزرگ‌تر است) | ب) <span class="math">${askPrime}² = ${firstCrossed}</span> | پ) <span class="math">${rangePrimes.join(" , ")}</span>`
+      });
+
+      // Q6: Division Method for Primality (روش تقسیم - کاردرکلاس صفحه ۲۶ و تمرین ۲ صفحه ۲۷)
+      const primePool = [83, 89, 97, 101, 103, 107, 109, 113, 127, 131, 137, 139, 149, 151, 157];
       const compPool = [91, 95, 111, 119, 121, 123, 133, 143, 147, 155, 161, 169];
       const isFirstPrime = rng() > 0.5;
       const checkA = pick(rng, primePool);
       const checkB = pick(rng, compPool);
       const num1 = isFirstPrime ? checkA : checkB;
       const num2 = isFirstPrime ? checkB : checkA;
+      const primesUpToSqrt = n => {
+        const res = [];
+        const sq = Math.floor(Math.sqrt(n));
+        for (let x = 2; x <= sq; x++) {
+          let ok = true;
+          for (let d = 2; d * d <= x; d++) if (x % d === 0) { ok = false; break; }
+          if (ok) res.push(x);
+        }
+        return res;
+      };
       const f1 = primeFactorization(num1);
       const f2 = primeFactorization(num2);
       const p1 = Object.keys(f1).length === 1 && f1[num1] === 1;
       const p2 = Object.keys(f2).length === 1 && f2[num2] === 1;
-      questions.push({
-        id: 5,
-        chapter: "فصل ۲: عددهای اول",
-        source: "مشابه تمرین صفحه ۲۷ کتاب",
-        points: 1.5,
-        promptHTML: `اول یا مرکب بودن هر یک از عددهای زیر را با روش بخش‌پذیری بر عددهای اول کوچک‌تر از جذر آن‌ها تعیین کنید (مراحل تقسیم را بنویسید):<div class="mt-2.5 flex justify-center gap-6"><span class="math text-base px-4 py-1.5">الف) ${num1}</span><span class="math text-base px-4 py-1.5">ب) ${num2}</span></div>`,
-        answerHTML: `الف) ${num1}: <strong>${p1 ? "اول" : "مرکب (" + fmtFactorizationHTML(f1) + ")"}</strong> | ب) ${num2}: <strong>${p2 ? "اول" : "مرکب (" + fmtFactorizationHTML(f2) + ")"}</strong>`
-      });
-
-      // Q6: Prime factorization (تمرین صفحه ۲۳)
-      const pfChoices = [72, 84, 90, 96, 108, 120, 126, 140, 144, 150, 168, 180, 196, 210, 216, 240];
-      const pfNum = pick(rng, pfChoices);
-      const pfMap = primeFactorization(pfNum);
+      const dList1 = primesUpToSqrt(num1);
+      const dList2 = primesUpToSqrt(num2);
       questions.push({
         id: 6,
         chapter: "فصل ۲: عددهای اول",
-        source: "مشابه تمرین صفحه ۲۳ کتاب",
+        source: "مطابق روش تقسیم (کاردرکلاس صفحه ۲۶ و تمرین ۲ صفحه ۲۷)",
         points: 1.5,
-        promptHTML: `عدد <span class="math">${pfNum}</span> را به روش درختی یا تقسیم متوالی به عامل‌های اول تجزیه کنید و حاصل را به صورت ضرب عددهای توان‌دار بنویسید.`,
-        answerHTML: `<span class="math">${pfNum} = ${fmtFactorizationHTML(pfMap)}</span>`
+        promptHTML: `با استفاده از <strong>روش تقسیم</strong> (یافتن جذر تقریبی و بررسی بخش‌پذیری بر عددهای اول کوچک‌تر یا مساوی آن) مشخص کنید هر یک از عددهای زیر <strong>اول</strong> هستند یا <strong>مرکب</strong> (نام عددهای اولی که امتحان می‌کنید را بنویسید):<div class="mt-2.5 flex justify-center gap-6"><span class="math text-base px-4 py-1.5">الف) ${num1}</span><span class="math text-base px-4 py-1.5">ب) ${num2}</span></div>`,
+        answerHTML: `الف) ${num1} (تقسیم بر <span class="math">${dList1.join(", ")}</span>): <strong>${p1 ? "اول" : "مرکب (" + fmtFactorizationHTML(f1) + ")"}</strong> | ب) ${num2} (تقسیم بر <span class="math">${dList2.join(", ")}</span>): <strong>${p2 ? "اول" : "مرکب (" + fmtFactorizationHTML(f2) + ")"}</strong>`
       });
 
-      // Q7: GCD & LCM via prime factorization
-      const pairs = [
-        [24, 36], [30, 45], [28, 42], [18, 24], [36, 48],
-        [40, 60], [20, 35], [32, 48], [24, 40], [45, 60], [18, 30]
+      // Q7: Coprime Numbers (اعداد نسبت به هم اول - فعالیت صفحه ۲۲ و تمرین ۱ صفحه ۲۳ و ۴ مرور فصل)
+      const coprimePairs = [
+        [8, 9, true], [9, 10, true], [14, 15, true], [15, 16, true],
+        [18, 25, true], [20, 21, true], [12, 15, false], [14, 21, false],
+        [16, 20, false], [15, 25, false], [18, 24, false], [24, 25, true]
       ];
-      const [gA, gB] = pick(rng, pairs);
-      const ansGcd = gcd(gA, gB);
-      const ansLcm = lcm(gA, gB);
+      const [cA, cB, isCop] = pick(rng, coprimePairs);
+      const baseNum = pick(rng, [4, 6, 8, 9, 10]);
+      const exampleCoprime = baseNum % 2 === 0 ? (baseNum + 1) : (baseNum + 2);
+      const exampleCoprime2 = baseNum % 2 === 0 ? (baseNum === 6 ? 25 : baseNum + 5) : (baseNum === 9 ? 16 : baseNum + 4);
       questions.push({
         id: 7,
         chapter: "فصل ۲: عددهای اول",
-        source: "مشابه تمرین‌های ترکیبی فصل ۲",
+        source: "مطابق اعداد نسبت به هم اول (صفحه ۲۲، تمرین ۱ صفحه ۲۳ و مرور فصل صفحه ۲۸)",
         points: 1,
-        promptHTML: `با کمک تجزیه به عامل‌های اول، ب.م.م و ک.م.م دو عدد <span class="math">${gA}</span> و <span class="math">${gB}</span> را به دست آورید.`,
-        answerHTML: `ب.م.م: <span class="math">${ansGcd}</span> | ک.م.م: <span class="math">${ansLcm}</span>`
+        promptHTML: `<div class="space-y-1.5 text-sm text-slate-700"><div>الف) آیا دو عدد <span class="math">${cA}</span> و <span class="math">${cB}</span> نسبت به هم اول هستند؟ دلیل خود را بنویسید.</div><div>ب) برای تساوی <span class="math">(${baseNum} , □) = 1</span> دو پاسخ مختلف که عدد <strong>مرکب</strong> باشند بنویسید.</div></div>`,
+        answerHTML: `الف) <strong>${isCop ? "بله" : "خیر"}</strong>، زیرا <span class="math">(${cA} , ${cB}) = ${gcd(cA, cB)}</span> | ب) مثال‌های درست مثل <span class="math">${exampleCoprime}</span> یا <span class="math">${exampleCoprime2}</span> (هر عدد مرکبی که ب.م.م آن با ${baseNum} برابر ۱ باشد)`
       });
 
       // -------- CHAPTER 3: چندضلعی‌ها (۵.۵ نمره) --------
-      // Q8: Regular polygon interior & exterior angles (درس ۴ و ۵ فصل ۳)
       const polyList = [5, 6, 8, 9, 10, 12];
       const nSide = pick(rng, polyList);
       const sumInt = (nSide - 2) * 180;
@@ -979,31 +1254,43 @@ function doGet() {
         chapter: "فصل ۳: چندضلعی‌ها",
         source: "مشابه تمرین درس ۴ و ۵ فصل ۳",
         points: 2,
-        promptHTML: `در یک <strong>${nSide}ضلعی منتظم</strong> موارد زیر را محاسبه کنید:<div class="mt-2 pr-4 space-y-1 text-sm text-slate-700"><div>الف) مجموع زاویه‌های داخلی آن چند درجه است؟</div><div>ب) اندازه هر زاویه داخلی آن را به دست آورید.</div><div>پ) اندازه هر زاویه خارجی آن چند درجه است؟</div></div>`,
+        promptHTML: `در یک <strong>${toFaDigits(nSide)}ضلعی منتظم</strong> موارد زیر را محاسبه کنید:<div class="mt-2 pr-4 space-y-1 text-sm text-slate-700"><div>الف) مجموع زاویه‌های داخلی آن چند درجه است؟</div><div>ب) اندازه هر زاویه داخلی آن را به دست آورید.</div><div>پ) اندازه هر زاویه خارجی آن چند درجه است؟</div></div>`,
         answerHTML: `الف) <span class="math">${sumInt}°</span> | ب) <span class="math">${eachInt}°</span> | پ) <span class="math">${eachExt}°</span>`
       });
 
-      // Q9: Parallelogram angles with SVG diagram (درس ۳ فصل ۳)
+      // Q9: HIGH-CLARITY Parallelogram SVG (tested & visible on all viewports and seeds)
       const acuteAngle = pick(rng, [52, 58, 62, 64, 68, 72, 74, 76]);
       const obtuseAngle = 180 - acuteAngle;
       const svgDiagram = `
-        <div class="flex justify-center my-3">
-          <svg viewBox="0 0 280 130" class="w-64 sm:w-72 h-auto bg-slate-50 border border-slate-200 rounded-xl p-1" dir="ltr">
-            <polygon points="55,25 235,25 200,105 20,105" fill="#e0f2fe" stroke="#0369a1" stroke-width="2.5" />
-            <text x="15" y="122" font-size="13" font-weight="bold" fill="#0f172a">D</text>
-            <text x="200" y="122" font-size="13" font-weight="bold" fill="#0f172a">C</text>
-            <text x="238" y="25" font-size="13" font-weight="bold" fill="#0f172a">B</text>
-            <text x="42" y="25" font-size="13" font-weight="bold" fill="#0f172a">A</text>
-            <!-- Angle D label -->
-            <path d="M 38,105 A 18,18 0 0,0 28,88" fill="none" stroke="#dc2626" stroke-width="2"/>
-            <text x="42" y="96" font-size="13" font-weight="bold" fill="#b91c1c">${acuteAngle}°</text>
-            <!-- Angle A label (y) -->
-            <text x="64" y="47" font-size="14" font-weight="bold" fill="#1e40af">y</text>
-            <!-- Angle B label (x) -->
-            <text x="206" y="47" font-size="14" font-weight="bold" fill="#047857">x</text>
-            <!-- Parallel ticks -->
-            <path d="M 140,20 L 146,25 L 140,30" fill="none" stroke="#0369a1" stroke-width="2"/>
-            <path d="M 110,100 L 116,105 L 110,110" fill="none" stroke="#0369a1" stroke-width="2"/>
+        <div class="flex justify-center my-4">
+          <svg viewBox="0 0 340 175" width="320" height="165" class="w-full max-w-[320px] h-auto bg-slate-50 border border-slate-200 rounded-xl" dir="ltr" role="img" aria-label="متوازی‌الاضلاع ABCD">
+            <!-- Parallelogram body: D(45,135), C(245,135), B(295,40), A(95,40) -->
+            <polygon points="45,135 245,135 295,40 95,40" fill="#e0f2fe" stroke="#0369a1" stroke-width="2.5" stroke-linejoin="round" />
+
+            <!-- Red shaded wedge for angle D (exact vector geometry) -->
+            <path d="M 45,135 L 82,135 A 37,37 0 0,0 62.2,102.2 Z" fill="#fecaca" fill-opacity="0.85" stroke="#dc2626" stroke-width="2" />
+
+            <!-- Parallel arrow marks on AB and DC -->
+            <path d="M 190,34 L 198,40 L 190,46" fill="none" stroke="#0369a1" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M 140,129 L 148,135 L 140,141" fill="none" stroke="#0369a1" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+            <!-- Angle D numeric pill badge (clearly visible) -->
+            <rect x="78" y="102" width="46" height="24" rx="7" fill="#ffffff" stroke="#dc2626" stroke-width="1.5" />
+            <text x="101" y="119" text-anchor="middle" font-size="14" font-weight="800" fill="#b91c1c" font-family="Vazirmatn, Arial, sans-serif">${acuteAngle}°</text>
+
+            <!-- Angle A (y) pill badge -->
+            <rect x="97" y="50" width="28" height="23" rx="6" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.5" />
+            <text x="111" y="66" text-anchor="middle" font-size="14" font-weight="800" fill="#1e40af" font-family="Arial, sans-serif">y</text>
+
+            <!-- Angle B (x) pill badge -->
+            <rect x="242" y="50" width="28" height="23" rx="6" fill="#ffffff" stroke="#047857" stroke-width="1.5" />
+            <text x="256" y="66" text-anchor="middle" font-size="14" font-weight="800" fill="#047857" font-family="Arial, sans-serif">x</text>
+
+            <!-- Vertex Labels -->
+            <text x="86" y="30" text-anchor="middle" font-size="16" font-weight="800" fill="#0f172a" font-family="Arial, sans-serif">A</text>
+            <text x="304" y="30" text-anchor="middle" font-size="16" font-weight="800" fill="#0f172a" font-family="Arial, sans-serif">B</text>
+            <text x="255" y="158" text-anchor="middle" font-size="16" font-weight="800" fill="#0f172a" font-family="Arial, sans-serif">C</text>
+            <text x="35" y="158" text-anchor="middle" font-size="16" font-weight="800" fill="#0f172a" font-family="Arial, sans-serif">D</text>
           </svg>
         </div>
       `;
@@ -1012,11 +1299,10 @@ function doGet() {
         chapter: "فصل ۳: چندضلعی‌ها",
         source: "مشابه تمرین درس ۳ (چهارضلعی‌ها)",
         points: 2,
-        promptHTML: `شکل روبه‌رو متوازی‌الاضلاع <span class="math-plain">ABCD</span> است. با ذکر دلیل، اندازه زاویه‌های <span class="math">x</span> و <span class="math">y</span> را به دست آورید:${svgDiagram}`,
+        promptHTML: `شکل روبه‌رو متوازی‌الاضلاع <span class="math-plain">ABCD</span> است که زاویه <span class="math">D = ${acuteAngle}°</span> می‌باشد. با ذکر دلیل، اندازه زاویه‌های <span class="math">x</span> و <span class="math">y</span> را به دست آورید:${svgDiagram}`,
         answerHTML: `<span class="math">x = ${acuteAngle}°</span> (زاویه‌های روبه‌رو در متوازی‌الاضلاع مساوی‌اند) | <span class="math">y = ${obtuseAngle}°</span> (مکمل زاویه مجاور: <span class="math-plain">180° − ${acuteAngle}°</span>)`
       });
 
-      // Q10: Symmetry axes & center of symmetry (درس ۱ فصل ۳)
       const shapes = [
         { name: "لوزی (غیرمربع)", axes: 2, center: "دارد" },
         { name: "مستطیل (غیرمربع)", axes: 2, center: "دارد" },
@@ -1035,11 +1321,10 @@ function doGet() {
         source: "مشابه کاردرکلاس و تمرین درس ۱ فصل ۳",
         points: 1.5,
         promptHTML: `برای هر یک از شکل‌های زیر، <strong>تعداد محورهای تقارن</strong> و <strong>داشتن یا نداشتن مرکز تقارن</strong> را بنویسید:<div class="mt-2 pr-4 space-y-1 text-sm text-slate-700"><div>الف) <strong>${sh1.name}</strong></div><div>ب) <strong>${sh2.name}</strong></div></div>`,
-        answerHTML: `الف) ${sh1.name}: <strong>${sh1.axes} محور</strong>، مرکز تقارن <strong>${sh1.center}</strong> | ب) ${sh2.name}: <strong>${sh2.axes} محور</strong>، مرکز تقارن <strong>${sh2.center}</strong>`
+        answerHTML: `الف) ${sh1.name}: <strong>${toFaDigits(sh1.axes)} محور</strong>، مرکز تقارن <strong>${sh1.center}</strong> | ب) ${sh2.name}: <strong>${toFaDigits(sh2.axes)} محور</strong>، مرکز تقارن <strong>${sh2.center}</strong>`
       });
 
       // -------- CHAPTER 4: جبر و معادله (۵.۵ نمره) --------
-      // Q11: Simplify algebraic expression (درس ۱ فصل ۴)
       const a1 = randInt(rng, 2, 6);
       const a2 = randInt(rng, 2, 5);
       const b1 = randInt(rng, 2, 6);
@@ -1056,7 +1341,6 @@ function doGet() {
         answerHTML: `<span class="math">${simX}x ${simY >= 0 ? "+" : "−"} ${Math.abs(simY)}y</span>`
       });
 
-      // Q12: Evaluate algebraic expression (درس ۲ فصل ۴)
       const evA = randInt(rng, 2, 5);
       const evB = randInt(rng, 2, 4);
       const evC = randInt(rng, 1, 6);
@@ -1072,7 +1356,6 @@ function doGet() {
         answerHTML: `<span class="math">${evA}(${fmtSigned(xVal)}) − ${evB}(${yVal}) + ${evC} = ${evAns}</span>`
       });
 
-      // Q13: Factoring algebraic expression (درس ۳ فصل ۴)
       const fCommon = pick(rng, [2, 3, 4, 5, 6]);
       const fP1 = randInt(rng, 2, 5);
       let fP2 = randInt(rng, 2, 7);
@@ -1088,8 +1371,6 @@ function doGet() {
         answerHTML: `<span class="math">${fCommon}xy(${fP1}x − ${fP2}y)</span>`
       });
 
-      // Q14: Linear equation with parentheses & variable on both sides (درس ۴ فصل ۴)
-      // Construct equation: p*(x - q) = r*x + s with guaranteed integer solution xSol
       const pCoeff = randInt(rng, 3, 6);
       const rCoeff = randInt(rng, 1, pCoeff - 1);
       const qVal = randInt(rng, 1, 5);
@@ -1121,14 +1402,19 @@ function doGet() {
             </div>
           `;
         }
+        // Only show textbook source reference in teacher's answer key view!
+        const sourceBadge = includeAnswers
+          ? `<span class="text-[11px] font-medium text-slate-500">${q.source}</span>`
+          : `<span class="text-xs font-bold text-slate-600">سوال ${toFaDigits(q.id)}</span>`;
+
         html += `
           <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-4 sm:p-5 print-card">
             <div class="flex items-start justify-between gap-3 mb-2">
               <div class="flex items-center gap-2">
-                <span class="w-7 h-7 rounded-lg bg-slate-100 text-slate-800 font-extrabold text-xs flex items-center justify-center shrink-0">${q.id}</span>
-                <span class="text-[11px] font-medium text-slate-500">${q.source}</span>
+                <span class="w-7 h-7 rounded-lg bg-slate-100 text-slate-800 font-extrabold text-xs flex items-center justify-center shrink-0">${toFaDigits(q.id)}</span>
+                ${sourceBadge}
               </div>
-              <span class="text-xs font-bold bg-brand-50 text-brand-700 border border-brand-200 px-2.5 py-0.5 rounded-full shrink-0">${q.points} نمره</span>
+              <span class="text-xs font-bold bg-brand-50 text-brand-700 border border-brand-200 px-2.5 py-0.5 rounded-full shrink-0">${toFaDigits(q.points)} نمره</span>
             </div>
             <div class="text-sm text-slate-800 leading-relaxed pr-1">${q.promptHTML}</div>
             ${includeAnswers ? `
@@ -1145,7 +1431,7 @@ function doGet() {
     }
 
     // ================== IMAGE COMPRESSION ==================
-    function compressImage(file, maxWidth = 1400, quality = 0.72) {
+    function compressImage(file, maxWidth = 1280, quality = 0.7) {
       return new Promise((resolve, reject) => {
         const reader = new FileReader();
         reader.onerror = reject;
@@ -1179,65 +1465,120 @@ function doGet() {
       document.getElementById("headerTitle").textContent = config.title;
       document.getElementById("headerSubtitle").textContent = `${config.school} | فصل ۱ تا ۴`;
       document.getElementById("welcomeExamTitle").textContent = config.title;
-      document.getElementById("welcomeSchoolLine").textContent = `${config.school} • فصل ۱ تا ۴ (سوالات استاندارد کتاب با اعداد اختصاصی)`;
+      document.getElementById("welcomeSchoolLine").textContent = `${config.school} • فصل‌های ۱ تا ۴ ریاضی هشتم`;
       document.getElementById("examPaperTitle").textContent = config.title;
-      document.getElementById("examPaperSchool").textContent = `${config.school} | بارم کل: ۲۰ نمره | مدت آزمون: ${config.durationMinutes} دقیقه`;
+      document.getElementById("examPaperSchool").textContent = `${config.school} | بارم کل: ۲۰ نمره | مدت آزمون: ${toFaDigits(config.durationMinutes)} دقیقه`;
 
       const badge = document.getElementById("connectionModeBadge");
-      if (config.scriptUrl && config.scriptUrl.startsWith("https://")) {
+      if (isValidScriptUrl(config.scriptUrl)) {
         badge.className = "text-xs font-medium px-3 py-1.5 rounded-full bg-emerald-50 text-emerald-800 border border-emerald-200 flex items-center gap-1.5";
-        badge.innerHTML = `<i data-lucide="cloud-check" class="w-3.5 h-3.5"></i><span>متصل به گوگل درایو دبیر</span>`;
+        badge.innerHTML = `<i data-lucide="cloud-check" class="w-3.5 h-3.5"></i><span>آماده ارسال آنلاین به دبیر</span>`;
       } else {
         badge.className = "text-xs font-medium px-3 py-1.5 rounded-full bg-amber-50 text-amber-800 border border-amber-200 flex items-center gap-1.5";
-        badge.innerHTML = `<i data-lucide="hard-drive" class="w-3.5 h-3.5"></i><span>حالت آزمایشی محلی (در مرورگر ذخیره می‌شود)</span>`;
+        badge.innerHTML = `<i data-lucide="hard-drive" class="w-3.5 h-3.5"></i><span>حالت ذخیره محلی</span>`;
       }
       if (window.lucide) lucide.createIcons();
     }
 
-    function switchTab(tabName) {
-      document.getElementById("viewStudent").classList.toggle("hidden", tabName !== "student");
-      document.getElementById("viewTeacher").classList.toggle("hidden", tabName !== "teacher");
-      document.getElementById("viewGuide").classList.toggle("hidden", tabName !== "guide");
+    function updateLeaveBadgeUI() {
+      const count = activeStudent ? Number(activeStudent.leaveCount || 0) : 0;
+      const badge = document.getElementById("leaveBadge");
+      const text = document.getElementById("leaveBadgeText");
+      if (!badge || !text) return;
+      text.textContent = `خروج: ${toFaDigits(count)} بار`;
+      if (count === 0) {
+        badge.className = "bg-slate-100 border border-slate-200 text-slate-600 px-2.5 py-1.5 rounded-xl flex items-center gap-1 text-xs font-bold";
+      } else if (count <= 2) {
+        badge.className = "bg-amber-50 border border-amber-300 text-amber-800 px-2.5 py-1.5 rounded-xl flex items-center gap-1 text-xs font-bold";
+      } else {
+        badge.className = "bg-red-50 border border-red-300 text-red-700 px-2.5 py-1.5 rounded-xl flex items-center gap-1 text-xs font-bold";
+      }
+    }
 
-      document.querySelectorAll(".nav-tab").forEach(btn => {
-        const active = btn.dataset.tab === tabName;
-        btn.className = active
-          ? "nav-tab px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition flex items-center gap-1.5 bg-white text-brand-700 shadow-sm"
-          : "nav-tab px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition flex items-center gap-1.5 text-slate-600 hover:text-slate-900";
-      });
+    function recordStudentLeave(reason) {
+      if (!activeStudent || isPickingFile) return;
+      if (!document.getElementById("viewTeacher").classList.contains("hidden")) return;
+      if (document.getElementById("studentExamView").classList.contains("hidden")) return;
+      const now = Date.now();
+      if (now - lastLeaveTs < 2000) return; // debounce blur + visibilitychange together
+      lastLeaveTs = now;
+      activeStudent.leaveCount = Number(activeStudent.leaveCount || 0) + 1;
+      const timeStr = new Date().toLocaleTimeString("fa-IR", { hour: "2-digit", minute: "2-digit", second: "2-digit" });
+      if (!Array.isArray(activeStudent.leaveLogs)) activeStudent.leaveLogs = [];
+      activeStudent.leaveLogs.push(timeStr);
+      saveActiveSession();
+      updateLeaveBadgeUI();
+    }
+
+    function openTeacherView() {
+      document.getElementById("viewStudent").classList.add("hidden");
+      document.getElementById("viewTeacher").classList.remove("hidden");
+      document.getElementById("headerBackToStudentBtn").classList.remove("hidden");
       if (window.lucide) lucide.createIcons();
     }
 
-    function startTimer(minutes) {
+    function openStudentView() {
+      document.getElementById("viewTeacher").classList.add("hidden");
+      document.getElementById("viewStudent").classList.remove("hidden");
+      document.getElementById("headerBackToStudentBtn").classList.add("hidden");
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function startTimerWithEndTime(endTimeMs) {
       clearInterval(timerInterval);
-      remainingSeconds = minutes * 60;
       const updateDisplay = () => {
-        const m = Math.floor(remainingSeconds / 60);
-        const s = remainingSeconds % 60;
+        const diffSec = Math.max(0, Math.floor((endTimeMs - Date.now()) / 1000));
+        const m = Math.floor(diffSec / 60);
+        const s = diffSec % 60;
         document.getElementById("timerText").textContent =
           `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
-        if (remainingSeconds <= 300) {
+        if (diffSec <= 300) {
           document.getElementById("timerBox").className = "bg-red-50 border border-red-300 text-red-700 px-3 py-1.5 rounded-xl flex items-center gap-1.5 text-sm font-bold animate-pulse";
+        } else {
+          document.getElementById("timerBox").className = "bg-amber-50 border border-amber-200 text-amber-800 px-3 py-1.5 rounded-xl flex items-center gap-1.5 text-sm font-bold";
+        }
+        if (diffSec === 0) {
+          clearInterval(timerInterval);
+          showToast("زمان آزمون به پایان رسید! لطفاً هر چه سریع‌تر عکس برگه خود را بارگذاری و ارسال کنید.", "error");
         }
       };
       updateDisplay();
-      timerInterval = setInterval(() => {
-        if (remainingSeconds > 0) {
-          remainingSeconds--;
-          updateDisplay();
-        } else {
-          clearInterval(timerInterval);
-          showToast("زمان آزمون به پایان رسید! لطفاً هر چه سریع‌تر عکس برگه خود را بارگذاری کنید.", "error");
-        }
-      }, 1000);
+      timerInterval = setInterval(updateDisplay, 1000);
+    }
+
+    function showExamScreen(student, photos = [], note = "") {
+      activeStudent = student;
+      uploadedPhotos = Array.isArray(photos) ? photos : [];
+      document.getElementById("stuNote").value = note || "";
+
+      const examData = generateExam(student.phone, student.salt);
+      activeStudent.versionCode = examData.versionCode;
+
+      document.getElementById("paperStuName").textContent = student.name;
+      document.getElementById("paperStuPhone").textContent = student.phone;
+      document.getElementById("paperStuClass").textContent = student.stuClass || "-";
+      document.getElementById("paperVersionCode").textContent = examData.versionCode;
+      document.getElementById("questionsContainer").innerHTML = renderQuestionsHTML(examData.questions, false);
+
+      if (typeof activeStudent.leaveCount !== "number") activeStudent.leaveCount = 0;
+      if (!Array.isArray(activeStudent.leaveLogs)) activeStudent.leaveLogs = [];
+      updateLeaveBadgeUI();
+      renderUploadPreviews();
+
+      document.getElementById("studentLoginCard").classList.add("hidden");
+      document.getElementById("studentSuccessCard").classList.add("hidden");
+      document.getElementById("studentExamView").classList.remove("hidden");
+      startTimerWithEndTime(student.endTime);
+      saveActiveSession();
+      if (window.lucide) lucide.createIcons();
     }
 
     function renderUploadPreviews() {
       const grid = document.getElementById("uploadPreviewGrid");
       grid.innerHTML = uploadedPhotos.map((src, idx) => `
         <div class="relative rounded-xl overflow-hidden border border-slate-200 bg-slate-100 aspect-[3/4]">
-          <img src="${src}" alt="صفحه ${idx + 1}" class="w-full h-full object-cover cursor-pointer" data-preview-idx="${idx}" />
-          <span class="absolute bottom-1 right-1 bg-slate-900/75 text-white text-[10px] px-2 py-0.5 rounded-md">صفحه ${idx + 1}</span>
+          <img src="${src}" alt="صفحه ${toFaDigits(idx + 1)}" class="w-full h-full object-cover cursor-pointer" data-preview-idx="${idx}" />
+          <span class="absolute bottom-1 right-1 bg-slate-900/75 text-white text-[10px] px-2 py-0.5 rounded-md">صفحه ${toFaDigits(idx + 1)}</span>
           <button type="button" data-remove-idx="${idx}" class="absolute top-1 left-1 w-6 h-6 rounded-full bg-red-600 hover:bg-red-500 text-white text-xs font-bold flex items-center justify-center shadow">×</button>
         </div>
       `).join("");
@@ -1271,14 +1612,14 @@ function doGet() {
       remoteSubmissions = [];
       const sourceText = document.getElementById("submissionsSourceText");
 
-      if (config.scriptUrl && config.scriptUrl.startsWith("https://")) {
+      if (isValidScriptUrl(config.scriptUrl)) {
         sourceText.textContent = "در حال دریافت لیست برگه‌ها از گوگل شیت...";
         try {
           const res = await fetch(config.scriptUrl);
           const json = await res.json();
           if (json && json.ok && Array.isArray(json.submissions)) {
             remoteSubmissions = json.submissions;
-            sourceText.textContent = `متصل به گوگل درایو (${remoteSubmissions.length} برگه آنلاین + ${localList.length} برگه محلی)`;
+            sourceText.textContent = `متصل به گوگل درایو (${toFaDigits(remoteSubmissions.length)} برگه آنلاین + ${toFaDigits(localList.length)} برگه محلی)`;
           } else {
             sourceText.textContent = "خطا در خواندن اطلاعات از گوگل شیت؛ نمایش برگه‌های محلی.";
           }
@@ -1286,31 +1627,32 @@ function doGet() {
           sourceText.textContent = "ارتباط با گوگل اسکریپت برقرار نشد؛ نمایش برگه‌های محلی.";
         }
       } else {
-        sourceText.textContent = "حالت آزمایشی محلی: برای دریافت برگه‌های دانش‌آموزان از اینترنت، آدرس گوگل اسکریپت را در تنظیمات وارد کنید.";
+        sourceText.textContent = "هنوز آدرس معتبر گوگل اپ اسکریپت (/exec) متصل نشده است. در تب «تنظیمات و گوگل شیت» لینک را ثبت و تست کنید.";
       }
 
       const combined = [...remoteSubmissions, ...localList];
-      document.getElementById("submissionCountBadge").textContent = String(combined.length);
+      document.getElementById("submissionCountBadge").textContent = toFaDigits(combined.length);
 
       const container = document.getElementById("submissionsListContainer");
       if (!combined.length) {
         container.innerHTML = `
           <div class="bg-white rounded-2xl border border-dashed border-slate-300 p-10 text-center text-slate-500 text-sm">
-            هنوز هیچ برگه‌ای ثبت نشده است. می‌توانید در تب «ورود دانش‌آموز» یک امتحان آزمایشی بدهید و عکس آپلود کنید تا اینجا نمایش داده شود.
+            هنوز هیچ برگه‌ای ثبت نشده است.
           </div>
         `;
         return;
       }
 
       container.innerHTML = combined.map((sub, idx) => {
+        const phoneVal = sub.phone || sub.studentId || "-";
         const photosHTML = (sub.photos || []).map((p, pIdx) => {
           const isHttp = String(p).startsWith("http");
           if (isHttp) {
             return `<a href="${p}" target="_blank" rel="noopener" class="px-3 py-2 rounded-xl bg-brand-50 border border-brand-200 text-brand-700 text-xs font-bold hover:bg-brand-100 flex items-center gap-1.5">
-              <i data-lucide="external-link" class="w-3.5 h-3.5"></i> مشاهده تصویر صفحه ${pIdx + 1} (درایو)
+              <i data-lucide="external-link" class="w-3.5 h-3.5"></i> مشاهده تصویر صفحه ${toFaDigits(pIdx + 1)} (درایو)
             </a>`;
           }
-          return `<img src="${p}" alt="برگه ${pIdx + 1}" data-sub-idx="${idx}" data-photo-idx="${pIdx}" class="w-20 h-24 object-cover rounded-xl border border-slate-200 cursor-pointer hover:opacity-80 transition sub-thumb" />`;
+          return `<img src="${p}" alt="برگه ${toFaDigits(pIdx + 1)}" data-sub-idx="${idx}" data-photo-idx="${pIdx}" class="w-20 h-24 object-cover rounded-xl border border-slate-200 cursor-pointer hover:opacity-80 transition sub-thumb" />`;
         }).join("");
 
         return `
@@ -1323,18 +1665,28 @@ function doGet() {
                 <div>
                   <h4 class="font-extrabold text-slate-900 text-sm sm:text-base">${sub.name || "بدون نام"} <span class="text-xs font-normal text-slate-500">(${sub.studentClass || "بدون کلاس"})</span></h4>
                   <p class="text-xs text-slate-500 mt-0.5">
-                    کد دانش‌آموزی: <strong dir="ltr" class="font-mono text-slate-800">${sub.studentId}</strong> |
+                    شماره همراه: <strong dir="ltr" class="font-mono text-slate-800">${phoneVal}</strong> |
                     کد برگه: <strong dir="ltr" class="font-mono text-brand-700">${sub.versionCode || "-"}</strong> |
                     ${formatPersianDate(sub.timestamp)}
                   </p>
                 </div>
               </div>
-              <button type="button" data-open-key="${sub.studentId}" data-open-salt="${sub.salt || config.salt}"
+              <button type="button" data-open-key="${phoneVal}" data-open-salt="${sub.salt || config.salt}"
                 class="open-key-btn px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold flex items-center gap-1.5 transition">
                 <i data-lucide="key-round" class="w-3.5 h-3.5"></i>
-                <span>مشاهده پاسخنامه این دانش‌آموز</span>
+                <span>مشاهده پاسخنامه</span>
               </button>
             </div>
+            ${(() => {
+              const lc = Number(sub.leaveCount || 0);
+              const logs = Array.isArray(sub.leaveLogs) && sub.leaveLogs.length ? ` (زمان‌ها: ${sub.leaveLogs.join("، ")})` : "";
+              if (lc === 0) {
+                return `<div class="inline-flex items-center gap-1.5 text-[11px] font-bold bg-emerald-50 border border-emerald-200 text-emerald-800 rounded-lg px-2.5 py-1">✅ بدون خروج از صفحه آزمون</div>`;
+              } else if (lc <= 2) {
+                return `<div class="text-[11px] font-bold bg-amber-50 border border-amber-300 text-amber-900 rounded-lg px-2.5 py-1.5">⚠️ خروج از صفحه / مرورگر: <strong>${toFaDigits(lc)} بار</strong>${logs}</div>`;
+              }
+              return `<div class="text-[11px] font-bold bg-red-50 border border-red-300 text-red-800 rounded-lg px-2.5 py-1.5">🚨 خروج از صفحه / مرورگر: <strong>${toFaDigits(lc)} بار</strong>${logs}</div>`;
+            })()}
             ${sub.note ? `<p class="text-xs bg-amber-50 border border-amber-200 text-amber-900 rounded-xl px-3 py-2">یادداشت دانش‌آموز: ${sub.note}</p>` : ""}
             <div class="flex flex-wrap gap-2.5 pt-1">
               ${photosHTML || `<span class="text-xs text-slate-400">بدون تصویر</span>`}
@@ -1346,13 +1698,13 @@ function doGet() {
       container.querySelectorAll(".sub-thumb").forEach(img => {
         img.addEventListener("click", () => {
           const s = combined[Number(img.dataset.subIdx)];
-          openLightbox(s.photos[Number(img.dataset.photoIdx)], `${s.name} - صفحه ${Number(img.dataset.photoIdx) + 1}`);
+          openLightbox(s.photos[Number(img.dataset.photoIdx)], `${s.name} - صفحه ${toFaDigits(Number(img.dataset.photoIdx) + 1)}`);
         });
       });
 
       container.querySelectorAll(".open-key-btn").forEach(btn => {
         btn.addEventListener("click", () => {
-          document.getElementById("akStuIdInput").value = btn.dataset.openKey;
+          document.getElementById("akPhoneInput").value = btn.dataset.openKey;
           renderAnswerKey(btn.dataset.openKey, btn.dataset.openSalt);
           switchTeacherSubtab("answerkey");
         });
@@ -1361,13 +1713,14 @@ function doGet() {
       if (window.lucide) lucide.createIcons();
     }
 
-    function renderAnswerKey(studentId, salt) {
-      const { versionCode, questions } = generateExam(studentId, salt || config.salt);
+    function renderAnswerKey(phoneVal, salt) {
+      const normalized = normalizePhone(phoneVal) || phoneVal;
+      const { versionCode, questions } = generateExam(normalized, salt || config.salt);
       const out = document.getElementById("answerKeyOutput");
       out.innerHTML = `
         <div class="bg-brand-50 border border-brand-200 rounded-2xl p-4 flex flex-wrap items-center justify-between gap-2 print-card">
           <div>
-            <h4 class="font-extrabold text-brand-900 text-sm sm:text-base">کلید تصحیح اختصاصی برای کد دانش‌آموزی: <span dir="ltr" class="font-mono">${studentId}</span></h4>
+            <h4 class="font-extrabold text-brand-900 text-sm sm:text-base">کلید تصحیح اختصاصی برای شماره: <span dir="ltr" class="font-mono">${normalized}</span></h4>
             <p class="text-xs text-brand-700 mt-0.5">سری آزمون: <span dir="ltr" class="font-mono">${salt || config.salt}</span> | کد برگه: <strong dir="ltr" class="font-mono">${versionCode}</strong></p>
           </div>
         </div>
@@ -1413,41 +1766,116 @@ function doGet() {
       a.click();
       a.remove();
       URL.revokeObjectURL(url);
-      showToast("فایل آماده index.html دانلود شد! حالا می‌توانید آن را در Netlify یا GitHub Pages آپلود کنید.", "success");
+      showToast("فایل index.html با تنظیمات جدید دانلود شد! آن را در گیت‌هاب جایگزین کنید.", "success");
+    }
+
+    async function testScriptConnection() {
+      const url = document.getElementById("cfgScriptUrl").value.trim();
+      const box = document.getElementById("scriptTestResult");
+      box.classList.remove("hidden");
+
+      if (!url) {
+        box.className = "text-xs rounded-xl px-3 py-2 border bg-amber-50 border-amber-200 text-amber-800";
+        box.textContent = "لطفاً ابتدا آدرس Web App گوگل اپ اسکریپت را وارد کنید.";
+        return;
+      }
+
+      if (url.includes("docs.google.com/spreadsheets")) {
+        box.className = "text-xs rounded-xl px-3 py-2 border bg-red-50 border-red-200 text-red-800";
+        box.textContent = "❌ خطا: این لینک خود گوگل شیت است و مستقیم کار نمی‌کند! باید از داخل شیت وارد Extensions → Apps Script شوید، کد Code.gs را Deploy کنید و لینک پایانی /exec را اینجا قرار دهید.";
+        return;
+      }
+
+      if (!isValidScriptUrl(url)) {
+        box.className = "text-xs rounded-xl px-3 py-2 border bg-red-50 border-red-200 text-red-800";
+        box.textContent = "❌ فرمت آدرس صحیح نیست. آدرس باید با https://script.google.com/macros/s/ شروع و با /exec تمام شود.";
+        return;
+      }
+
+      box.className = "text-xs rounded-xl px-3 py-2 border bg-blue-50 border-blue-200 text-blue-800";
+      box.textContent = "در حال تست ارتباط با گوگل اپ اسکریپت...";
+
+      try {
+        const res = await fetch(url);
+        const json = await res.json();
+        if (json && json.ok) {
+          box.className = "text-xs rounded-xl px-3 py-2 border bg-emerald-50 border-emerald-200 text-emerald-800";
+          box.textContent = `✅ اتصال موفق بود! (${toFaDigits((json.submissions || []).length)} برگه در گوگل شیت پیدا شد). حالا روی «دانلود index.html آماده آپلود» بزنید.`;
+        } else {
+          box.className = "text-xs rounded-xl px-3 py-2 border bg-red-50 border-red-200 text-red-800";
+          box.textContent = "❌ پاسخ نامعتبر از اسکریپت: " + (json && json.error ? json.error : "مطمئن شوید دسترسی Deploy روی Anyone است.");
+        }
+      } catch (e) {
+        box.className = "text-xs rounded-xl px-3 py-2 border bg-red-50 border-red-200 text-red-800";
+        box.textContent = "❌ ارتباط برقرار نشد. مطمئن شوید در گوگل اپ اسکریپت گزینه Who has access روی Anyone تنظیم شده و دوباره New deployment گرفته‌اید.";
+      }
+    }
+
+    async function handleSelectedImageFiles(fileList) {
+      const files = Array.from(fileList || []);
+      if (!files.length) return;
+      if (uploadedPhotos.length + files.length > 4) {
+        showToast("حداکثر می‌توانید ۴ تصویر بارگذاری کنید.", "error");
+        return;
+      }
+      showToast("در حال آماده‌سازی تصویر...");
+      for (const file of files) {
+        try {
+          const dataUrl = await compressImage(file);
+          uploadedPhotos.push(dataUrl);
+        } catch (err) {
+          showToast("خطا در خواندن تصویر.", "error");
+        }
+      }
+      renderUploadPreviews();
+      saveActiveSession();
+      showToast("تصویر اضافه شد.", "success");
     }
 
     // ================== EVENT LISTENERS ==================
-    document.querySelectorAll(".nav-tab").forEach(btn => {
-      btn.addEventListener("click", () => switchTab(btn.dataset.tab));
+    // Secret Teacher Panel trigger: 5 rapid clicks on the calculator logo
+    document.getElementById("secretLogoTrigger").addEventListener("click", () => {
+      logoClickCount++;
+      clearTimeout(logoClickTimer);
+      logoClickTimer = setTimeout(() => { logoClickCount = 0; }, 1600);
+      if (logoClickCount >= 5) {
+        logoClickCount = 0;
+        openTeacherView();
+      }
     });
+
+    document.getElementById("headerBackToStudentBtn").addEventListener("click", openStudentView);
 
     document.getElementById("studentLoginForm").addEventListener("submit", e => {
       e.preventDefault();
       const name = document.getElementById("stuName").value.trim();
-      const stuId = document.getElementById("stuId").value.trim();
+      const phone = normalizePhone(document.getElementById("stuPhone").value);
       const stuClass = document.getElementById("stuClass").value.trim();
-      if (!name || !stuId) {
-        showToast("لطفاً نام و کد دانش‌آموزی را وارد کنید.", "error");
+
+      if (!name) {
+        showToast("لطفاً نام و نام خانوادگی خود را وارد کنید.", "error");
+        return;
+      }
+      if (!isValidIranMobile(phone)) {
+        showToast("شماره تلفن همراه باید ۱۱ رقم باشد و با 09 شروع شود (مثال: 09123456789).", "error");
         return;
       }
 
-      const examData = generateExam(stuId, config.salt);
-      activeStudent = { name, stuId, stuClass, salt: config.salt, versionCode: examData.versionCode };
-      uploadedPhotos = [];
-      renderUploadPreviews();
-
-      document.getElementById("paperStuName").textContent = name;
-      document.getElementById("paperStuId").textContent = stuId;
-      document.getElementById("paperStuClass").textContent = stuClass || "-";
-      document.getElementById("paperVersionCode").textContent = examData.versionCode;
-      document.getElementById("questionsContainer").innerHTML = renderQuestionsHTML(examData.questions, false);
-
-      document.getElementById("studentLoginCard").classList.add("hidden");
-      document.getElementById("studentSuccessCard").classList.add("hidden");
-      document.getElementById("studentExamView").classList.remove("hidden");
-      startTimer(config.durationMinutes);
+      const student = {
+        name,
+        phone,
+        stuClass,
+        salt: config.salt,
+        endTime: Date.now() + config.durationMinutes * 60 * 1000,
+        leaveCount: 0,
+        leaveLogs: []
+      };
+      showExamScreen(student, [], "");
       window.scrollTo({ top: 0, behavior: "smooth" });
-      if (window.lucide) lucide.createIcons();
+    });
+
+    document.getElementById("stuNote").addEventListener("input", () => {
+      saveActiveSession();
     });
 
     document.getElementById("printExamBtn").addEventListener("click", () => window.print());
@@ -1455,30 +1883,47 @@ function doGet() {
 
     document.getElementById("exitExamBtn").addEventListener("click", () => {
       clearInterval(timerInterval);
+      clearActiveSession();
+      activeStudent = null;
+      uploadedPhotos = [];
       document.getElementById("studentExamView").classList.add("hidden");
       document.getElementById("studentLoginCard").classList.remove("hidden");
     });
 
+    document.querySelector('label[for="cameraInput"]').addEventListener("click", () => {
+      isPickingFile = true;
+      setTimeout(() => { isPickingFile = false; }, 15000);
+    });
+    document.querySelector('label[for="photoInput"]').addEventListener("click", () => {
+      isPickingFile = true;
+      setTimeout(() => { isPickingFile = false; }, 15000);
+    });
+
+    document.getElementById("cameraInput").addEventListener("change", async e => {
+      await handleSelectedImageFiles(e.target.files);
+      e.target.value = "";
+      setTimeout(() => { isPickingFile = false; }, 1000);
+    });
+
     document.getElementById("photoInput").addEventListener("change", async e => {
-      const files = Array.from(e.target.files || []);
-      if (!files.length) return;
-      if (uploadedPhotos.length + files.length > 4) {
-        showToast("حداکثر می‌توانید ۴ تصویر آپلود کنید.", "error");
-        e.target.value = "";
-        return;
-      }
-      showToast("در حال فشرده‌سازی و آماده‌سازی تصاویر...");
-      for (const file of files) {
-        try {
-          const dataUrl = await compressImage(file);
-          uploadedPhotos.push(dataUrl);
-        } catch (err) {
-          showToast("خطا در خواندن یکی از تصاویر.", "error");
+      await handleSelectedImageFiles(e.target.files);
+      e.target.value = "";
+      setTimeout(() => { isPickingFile = false; }, 1000);
+    });
+
+    // Track tab switches / browser exits
+    document.addEventListener("visibilitychange", () => {
+      if (document.hidden) {
+        recordStudentLeave("hidden");
+      } else if (activeStudent && !isPickingFile && Number(activeStudent.leaveCount || 0) > 0 && Date.now() - lastLeaveTs < 600000) {
+        // Welcome back notice
+        if (!document.getElementById("studentExamView").classList.contains("hidden")) {
+          showToast(`توجه: خروج شما از صفحه آزمون ثبت شد (تعداد کل: ${toFaDigits(activeStudent.leaveCount)} بار).`, "error");
         }
       }
-      e.target.value = "";
-      renderUploadPreviews();
-      showToast("تصاویر آماده ارسال شدند.", "success");
+    });
+    window.addEventListener("blur", () => {
+      recordStudentLeave("blur");
     });
 
     document.getElementById("uploadPreviewGrid").addEventListener("click", e => {
@@ -1486,12 +1931,13 @@ function doGet() {
       if (rmBtn) {
         uploadedPhotos.splice(Number(rmBtn.dataset.removeIdx), 1);
         renderUploadPreviews();
+        saveActiveSession();
         return;
       }
       const img = e.target.closest("[data-preview-idx]");
       if (img) {
         const idx = Number(img.dataset.previewIdx);
-        openLightbox(uploadedPhotos[idx], `پیش‌نمایش صفحه ${idx + 1}`);
+        openLightbox(uploadedPhotos[idx], `پیش‌نمایش صفحه ${toFaDigits(idx + 1)}`);
       }
     });
 
@@ -1509,16 +1955,18 @@ function doGet() {
       const payload = {
         timestamp: new Date().toISOString(),
         name: activeStudent.name,
-        studentId: activeStudent.stuId,
+        phone: activeStudent.phone,
         studentClass: activeStudent.stuClass,
         versionCode: activeStudent.versionCode,
         salt: activeStudent.salt,
         note: document.getElementById("stuNote").value.trim(),
-        photos: uploadedPhotos
+        photos: uploadedPhotos,
+        leaveCount: Number(activeStudent.leaveCount || 0),
+        leaveLogs: Array.isArray(activeStudent.leaveLogs) ? activeStudent.leaveLogs : []
       };
 
       let sentRemote = false;
-      if (config.scriptUrl && config.scriptUrl.startsWith("https://")) {
+      if (isValidScriptUrl(config.scriptUrl)) {
         try {
           await fetch(config.scriptUrl, {
             method: "POST",
@@ -1539,12 +1987,15 @@ function doGet() {
       }
 
       clearInterval(timerInterval);
+      clearActiveSession();
       document.getElementById("studentExamView").classList.add("hidden");
       document.getElementById("successVersionCode").textContent = activeStudent.versionCode;
       document.getElementById("successMsgText").textContent = sentRemote
-        ? "تصاویر برگه شما با موفقیت به گوگل درایو دبیر ارسال و ثبت شد."
-        : "برگه شما در حافظه محلی مرورگر ذخیره شد (حالت آزمایشی). برای ارسال آنلاین از دانش‌آموزان به دبیر، لینک گوگل اسکریپت را در پنل دبیر متصل کنید.";
+        ? "تصاویر برگه شما با موفقیت برای دبیر ارسال و ثبت شد."
+        : "برگه شما در حافظه این دستگاه ذخیره شد.";
       document.getElementById("studentSuccessCard").classList.remove("hidden");
+      activeStudent = null;
+      uploadedPhotos = [];
 
       btn.disabled = false;
       btn.innerHTML = `<i data-lucide="send" class="w-4 h-4"></i><span>ثبت نهایی و ارسال برگه</span>`;
@@ -1568,7 +2019,7 @@ function doGet() {
         refreshSubmissions();
         showToast("با موفقیت وارد پنل دبیر شدید.", "success");
       } else {
-        showToast("رمز عبور اشتباه است! (رمز پیش‌فرض: 1234)", "error");
+        showToast("رمز عبور اشتباه است!", "error");
       }
     });
 
@@ -1592,41 +2043,42 @@ function doGet() {
 
     document.getElementById("answerKeyForm").addEventListener("submit", e => {
       e.preventDefault();
-      const id = document.getElementById("akStuIdInput").value.trim();
-      if (!id) return;
-      renderAnswerKey(id, config.salt);
+      const phoneVal = document.getElementById("akPhoneInput").value.trim();
+      if (!phoneVal) return;
+      renderAnswerKey(phoneVal, config.salt);
     });
+
+    document.getElementById("testScriptBtn").addEventListener("click", testScriptConnection);
+
+    function applySettingsFromForm() {
+      const scriptUrl = document.getElementById("cfgScriptUrl").value.trim();
+      config = {
+        title: document.getElementById("cfgTitle").value.trim() || DEFAULT_CONFIG.title,
+        school: document.getElementById("cfgSchool").value.trim() || DEFAULT_CONFIG.school,
+        durationMinutes: Math.max(10, Number(document.getElementById("cfgDuration").value) || 60),
+        salt: document.getElementById("cfgSalt").value.trim() || DEFAULT_CONFIG.salt,
+        teacherPass: document.getElementById("cfgPass").value.trim() || "1234",
+        scriptUrl
+      };
+      saveConfig(config);
+      syncHeaderFromConfig();
+    }
 
     document.getElementById("settingsForm").addEventListener("submit", e => {
       e.preventDefault();
-      config = {
-        title: document.getElementById("cfgTitle").value.trim() || DEFAULT_CONFIG.title,
-        school: document.getElementById("cfgSchool").value.trim() || DEFAULT_CONFIG.school,
-        durationMinutes: Math.max(10, Number(document.getElementById("cfgDuration").value) || 60),
-        salt: document.getElementById("cfgSalt").value.trim() || DEFAULT_CONFIG.salt,
-        teacherPass: document.getElementById("cfgPass").value.trim() || "1234",
-        scriptUrl: document.getElementById("cfgScriptUrl").value.trim()
-      };
-      saveConfig(config);
-      syncHeaderFromConfig();
-      showToast("تنظیمات ذخیره شد.", "success");
+      applySettingsFromForm();
+      if (config.scriptUrl && !isValidScriptUrl(config.scriptUrl)) {
+        showToast("تنظیمات ذخیره شد، اما آدرس گوگل اپ اسکریپت معتبر نیست (/exec).", "error");
+      } else {
+        showToast("تنظیمات با موفقیت ذخیره شد.", "success");
+      }
     });
 
     document.getElementById("downloadConfiguredHtmlBtn").addEventListener("click", () => {
-      config = {
-        title: document.getElementById("cfgTitle").value.trim() || DEFAULT_CONFIG.title,
-        school: document.getElementById("cfgSchool").value.trim() || DEFAULT_CONFIG.school,
-        durationMinutes: Math.max(10, Number(document.getElementById("cfgDuration").value) || 60),
-        salt: document.getElementById("cfgSalt").value.trim() || DEFAULT_CONFIG.salt,
-        teacherPass: document.getElementById("cfgPass").value.trim() || "1234",
-        scriptUrl: document.getElementById("cfgScriptUrl").value.trim()
-      };
-      saveConfig(config);
-      syncHeaderFromConfig();
+      applySettingsFromForm();
       downloadConfiguredHTML();
     });
 
-    // Copy Google Apps Script code
     document.getElementById("copyScriptBtn").addEventListener("click", () => {
       const code = document.getElementById("appsScriptCodeBlock").textContent;
       if (navigator.clipboard && navigator.clipboard.writeText) {
@@ -1666,8 +2118,22 @@ function doGet() {
       lbState.zoom = Math.max(0.5, lbState.zoom - 0.25); updateLightboxTransform();
     });
 
-    // Init
+    // ================== INIT ==================
     syncHeaderFromConfig();
+
+    // Check secret URL param ?teacher=1
+    try {
+      const params = new URLSearchParams(window.location.search);
+      if (params.get("teacher") === "1") {
+        openTeacherView();
+      }
+    } catch (e) {}
+
+    // Restore active student session across refresh!
+    const savedSession = loadActiveSession();
+    if (savedSession && savedSession.student && savedSession.student.phone) {
+      showExamScreen(savedSession.student, savedSession.photos || [], savedSession.note || "");
+    }
   </script>
 
 </body></html>
